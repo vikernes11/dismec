@@ -211,7 +211,15 @@ if (form) {
     const lead = serviceDialog.querySelector('[data-dialog-lead]');
     const page = serviceDialog.querySelector('[data-dialog-page]');
     const whatsapp = serviceDialog.querySelector('[data-dialog-whatsapp]');
-    if (image) { image.src = item.image; image.alt = item.title; }
+    const hasImage = Boolean(item.image);
+    serviceDialog.querySelector('.premium-dialog-grid')?.classList.toggle('is-text-only', !hasImage);
+    const media = serviceDialog.querySelector('.premium-dialog-media');
+    if (media) media.hidden = !hasImage;
+    if (image) {
+      if (hasImage) image.src = item.image;
+      else image.removeAttribute('src');
+      image.alt = hasImage ? item.title : '';
+    }
     if (tag) tag.textContent = item.tag;
     if (title) title.textContent = item.title;
     if (lead) lead.textContent = item.intro;

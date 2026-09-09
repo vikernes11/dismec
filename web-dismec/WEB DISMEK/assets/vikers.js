@@ -30,6 +30,7 @@
     climatizacion: 'hvac', acondicionado: 'hvac', refrigeracion: 'hvac',
     vehiculos: 'vehiculo', carros: 'carro', cargadores: 'cargador', recargas: 'recarga', armonicos: 'armonico',
     aplicaciones: 'software', aplicacion: 'software', app: 'software', apps: 'software', programacion: 'software',
+    pcbs: 'pcb', gerbers: 'gerber', microcontroladores: 'microcontrolador',
     telefonos: 'telefono', celular: 'telefono', email: 'correo', emails: 'correo',
     documentos: 'archivo', documentacion: 'archivo', editables: 'editable',
     calcula: 'calculo', calcule: 'calculo', calculos: 'calculo', calcular: 'calculo', dimensionar: 'calculo',
@@ -39,7 +40,10 @@
     acreditada: 'acreditado', acreditadas: 'acreditado', acreditado: 'acreditado', acreditados: 'acreditado', acreditacion: 'acreditado',
     homologada: 'homologado', homologadas: 'homologado', homologado: 'homologado', homologados: 'homologado', homologacion: 'homologado'
   }));
+  const PCB_SERVICE_SLUG = 'diseno-pcb-sistemas-embebidos';
+  const PCB_SIGNAL_TOKENS = new Set(['pcb','gerber','microcontrolador','arduino','esp32','stm32','firmware','protoboard']);
   const SERVICE_SIGNAL_TOKENS = new Set([
+    ...PCB_SIGNAL_TOKENS,
     'asme','recipiente','recipientes','solar','hvac','mep','retie','electrico','vehiculo','carro','cargador','electromovilidad','recarga','evse','analizador','armonico','thd','estructura','estructuras','acero','nsr','mecanico','maquinaria','planos','fabricacion','cfd','fea','simulacion','pid','tuberia','tuberias','gases','medicinales','hidrosanitario','concreto','patologia','fisuras','vulnerabilidad','sismica','subestacion','subestaciones','potencia','contencion','taludes','hidraulica','vivienda','diagnostico','integracion','automatizacion'
   ]);
   const DIRECT_SERVICE_TOKENS = new Map(Object.entries({
@@ -261,11 +265,30 @@
 
   function findById(id) { return index?.candidates.find((item) => item.id === id); }
 
+  function hasPcbContext(text, tokens) {
+    return tokens.some((token) => PCB_SIGNAL_TOKENS.has(token))
+      || /\b(?:placas? electronicas?|circuitos? impresos?|sistemas? embebidos?)\b/.test(text);
+  }
+
+  function pcbIntent(text, tokens) {
+    // Route to published FAQs so fabrication, deliverables and series keep their scope conditions.
+    const faq = (number) => ({ type: 'candidate', id: `service-${PCB_SERVICE_SLUG}-${number}` });
+    if (/\b(?:masiv[ao]s?|lotes?|series?|gran escala)\b/.test(text)) return faq('06');
+    if (tokens.has('gerber') || /\b(?:bom|bill of materials|pick and place|archivos? (?:de |para )?fabricacion)\b/.test(text)) return faq('02');
+    if (tokens.has('protoboard') || /\bprototipos?\b.*\b(?:arduino|existente|previo)\b/.test(text)
+      || /\b(?:partir|convertir|migrar|pasar|reemplazar)\b.*\b(?:arduino|prototipos?)\b/.test(text)) return faq('05');
+    if (/\b(?:solo|solamente|unicamente)\b.*\b(?:diseno|esquematico|pcb)\b/.test(text) || /\bsin (?:fabricar|fabricacion)\b/.test(text)) return faq('01');
+    if (/\b(?:fabrica|fabricar|fabrican|fabricacion|suministro|ensamblaje|ensamblar|soldadura)\b/.test(text)) return faq('03');
+    if (['microcontrolador','arduino','esp32','stm32','firmware'].some((token) => tokens.has(token))) return faq('04');
+    return { type: 'candidate', id: PCB_SERVICE_SLUG };
+  }
+
   function fixedIntent(queryText) {
     const text = normalize(queryText);
     const tokenList = tokenize(queryText);
     const tokens = new Set(tokenList);
-    const hasSpecificService = tokenList.some((token) => SERVICE_SIGNAL_TOKENS.has(token));
+    const pcbContext = hasPcbContext(text, tokenList);
+    const hasSpecificService = pcbContext || tokenList.some((token) => SERVICE_SIGNAL_TOKENS.has(token));
     if (/^(hola|buenas|buenos dias|buenas tardes|buenas noches|hey)$/.test(text)) return { type: 'welcome' };
     if (['certificado','cumplimiento','garantia','acreditado','homologado'].some((token) => tokens.has(token))) return { type: 'verification' };
     const directProfessionalRequest = /^(?:por favor )?(?:hazme|haz|haga|calcula|calcular|calcule|calculame|dimensiona|dimensionar|dimensione|dimensioname|valida|validar|valide|validame|diagnostica|diagnosticar|diagnostique|analiza|analizar|resuelve|resolver|determina|determinar|realiza|disena|disenar|disename|diseneme|elabora|elaborar|elabore|prepara|preparar|prepare|simula|simular|simule|modela|modelar|modele|evalua|evaluar|evalue|revisa|revisar|revise|firma|firmar)\b(?!\s+(?:dismek|ustedes|la empresa|su empresa)\b)/;
@@ -277,7 +300,11 @@
     if (['telefono','correo','whatsapp','contacto','hablar'].some((token) => tokens.has(token))) return { type: 'candidate', id: 'general-contacto' };
     if (/\b(fuera|remoto|otra ciudad|colombia)\b/.test(text)) return { type: 'candidate', id: 'general-cobertura' };
     const directServices = new Set(tokenList.map((token) => DIRECT_SERVICE_TOKENS.get(token)).filter(Boolean));
-    if (directServices.size === 1) return { type: 'candidate', id: Array.from(directServices)[0] };
+    if (pcbContext) directServices.add(PCB_SERVICE_SLUG);
+    if (directServices.size === 1) {
+      if (pcbContext) return pcbIntent(text, tokens);
+      return { type: 'candidate', id: Array.from(directServices)[0] };
+    }
     if (!hasSpecificService && /\b(servicios|soluciones|capacidades)\b/.test(text) && tokenList.length <= 4) return { type: 'candidate', id: 'general-servicios' };
     if (!hasSpecificService && /\b(software|programas|herramientas)\b/.test(text) && tokenList.length <= 4) return { type: 'candidate', id: 'general-software' };
     return null;
@@ -315,7 +342,9 @@
       if (item) return { type: 'candidate', item };
     }
 
-    const hasSpecificService = tokenize(queryText).some((token) => SERVICE_SIGNAL_TOKENS.has(token));
+    const queryTokens = tokenize(queryText);
+    const hasSpecificService = hasPcbContext(normalize(queryText), queryTokens)
+      || queryTokens.some((token) => SERVICE_SIGNAL_TOKENS.has(token));
     const ranked = rank(queryText).filter((result) => (
       !hasSpecificService || !['general-servicios', 'general-software'].includes(result.item.id)
     ));

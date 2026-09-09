@@ -772,3 +772,7 @@ input:focus, textarea:focus, select:focus { outline: 3px solid rgba(47,95,126,0.
   .home-v3 *,.home-v3 *::before,.home-v3 *::after { scroll-behavior:auto!important; animation:none!important; transition-duration:.01ms!important; }
   .reveal-ready .reveal-item { opacity:1; transform:none; }
 }
+
+/* Text fallback for the PCB service until its technical image is supplied. */
+.service-media-fallback { color: var(--ink); }
+.premium-dialog-grid.is-text-only { grid-template-columns:1fr; }

@@ -861,6 +861,71 @@
       ]
     },
     {
+      "slug": "diseno-pcb-sistemas-embebidos",
+      "title": "Diseño, prototipado y fabricación de PCB y sistemas electrónicos",
+      "summary": "Desarrollamos soluciones electrónicas desde la definición funcional y el diseño esquemático hasta el PCB, firmware, prototipo y documentación de fabricación, integrando sensores, microcontroladores, comunicaciones y sistemas de control según las necesidades del proyecto.",
+      "url": "/servicios/diseno-pcb-sistemas-embebidos.html",
+      "keywords": [
+        "PCB y sistemas embebidos",
+        "Diseño, prototipado y fabricación de PCB y sistemas electrónicos",
+        "Electrónica, sistemas y software",
+        "PCB",
+        "placas electrónicas",
+        "circuitos electrónicos",
+        "cálculo electrónico",
+        "esquemáticos",
+        "Gerber",
+        "BOM",
+        "firmware",
+        "microcontroladores",
+        "sistemas embebidos",
+        "Arduino",
+        "ESP32",
+        "STM32",
+        "prototipos electrónicos",
+        "fabricación PCB",
+        "Adquisición de datos, instrumentación, monitoreo de variables y sistemas de sensores.",
+        "Automatización, control de motores, dispositivos de control e interfaces máquina-sensor.",
+        "IoT, electrónica industrial y electrónica para equipos mecánicos.",
+        "Bancos experimentales, sistemas para investigación y prototipos universitarios.",
+        "Monitoreo energético y sistemas asociados a energías renovables.",
+        "Herramientas de diseño esquemático y PCB seleccionadas según formatos y requisitos del proyecto.",
+        "Simulación electrónica y cálculo verificable cuando sean necesarios para el diseño.",
+        "Entornos de desarrollo de firmware y programación de microcontroladores compatibles con la plataforma acordada.",
+        "CAD mecánico para integración de tarjetas y gabinetes, y herramientas de documentación técnica y control de versiones."
+      ],
+      "scope": [
+        "Requerimientos y arquitectura: levantamiento de necesidades, restricciones, diagramas de bloques e interfaces de acuerdo con los requisitos confirmados.",
+        "Diseño y cálculo electrónico: esquemáticos, selección y dimensionamiento de componentes, alimentación, consumos, protecciones eléctricas y conectores según las condiciones de operación.",
+        "Circuitos analógicos y digitales: interfaces de sensores, acondicionamiento de señales y conversión ADC/DAC cuando aplique.",
+        "Comunicaciones: selección e integración de UART, I2C, SPI, CAN, RS-485, USB, Ethernet, Wi-Fi o Bluetooth según la arquitectura y el entorno.",
+        "Microcontroladores y firmware: plataformas Arduino, ESP32, STM32 u otras familias cuando correspondan; programación, depuración e interacción con sensores y actuadores según alcance.",
+        "Diseño y ruteo PCB: definición de capas, planos de cobre, máscara, serigrafía, conectores y restricciones mecánicas; comprobaciones ERC y DRC y consideraciones básicas de integridad de señal cuando apliquen.",
+        "Fabricación y ensamblaje: gestión de fabricación de prototipos, suministro de PCB, adquisición de componentes y soldadura THT/SMD únicamente cuando estén incluidos en la propuesta.",
+        "Pruebas e integración: pruebas funcionales, depuración, registro de resultados e integración con elementos mecánicos, gabinetes, software y sistemas eléctricos según alcance."
+      ],
+      "deliverables": [
+        "Diagrama de arquitectura y esquemático eléctrico/electrónico.",
+        "Memoria de cálculo y selección de componentes según alcance.",
+        "Proyecto editable de PCB, archivos Gerber y archivos de perforación según los formatos acordados.",
+        "BOM (Bill of Materials o lista de materiales), planos de ensamblaje, archivos de fabricación y Pick and Place cuando aplique.",
+        "Firmware o código fuente y documentación de programación según el alcance contractual.",
+        "Informe de pruebas, registro de versiones, cambios y pendientes de confirmación.",
+        "PCB prototipo ensamblada únicamente cuando esté incluida en la propuesta; modelos 3D STEP de la tarjeta cuando estén disponibles."
+      ],
+      "standards": [
+        "Los criterios y normas se seleccionan de acuerdo con el tipo de producto, sector, fabricación y requisitos contractuales.",
+        "Se confirman límites eléctricos, ambiente de operación, interfaces, criterios de aceptación y restricciones del fabricante antes del diseño detallado.",
+        "Las revisiones ERC y DRC, la documentación de versiones y las pruebas acordadas respaldan la verificación del diseño; cualquier ensayo o certificación de producto se define expresamente en el alcance."
+      ],
+      "software": [
+        "Herramientas de diseño esquemático y PCB seleccionadas según formatos y requisitos del proyecto.",
+        "Simulación electrónica y cálculo verificable cuando sean necesarios para el diseño.",
+        "Entornos de desarrollo de firmware y programación de microcontroladores compatibles con la plataforma acordada.",
+        "CAD mecánico para integración de tarjetas y gabinetes, y herramientas de documentación técnica y control de versiones."
+      ]
+    },
+    {
       "slug": "sistemas-integracion",
       "title": "Arquitectura e integración de sistemas",
       "summary": "Diseñamos la arquitectura funcional y técnica que conecta procesos, datos, aplicaciones e infraestructura, con entregables verificables y un alcance de seguridad definido desde el inicio.",
@@ -868,7 +933,7 @@
       "keywords": [
         "Sistemas e integración",
         "Arquitectura e integración de sistemas",
-        "Sistemas y software",
+        "Electrónica, sistemas y software",
         "integración de sistemas",
         "automatización",
         "electrónica",
@@ -917,7 +982,7 @@
       "keywords": [
         "Programación y software",
         "Programación y desarrollo de software a medida",
-        "Sistemas y software",
+        "Electrónica, sistemas y software",
         "software",
         "programación",
         "aplicaciones web",
@@ -1099,7 +1164,7 @@
     {
       "id": "general-servicios",
       "question": "¿Qué servicios ofrece DISMEK?",
-      "answer": "El catálogo publicado incluye: Recipientes ASME; Solar fotovoltaica; HVAC y MEP; Diseño eléctrico; Vehículos eléctricos y cargadores; Estructuras metálicas; Diseño mecánico; Planos de fabricación; Simulación CFD/FEA; Tuberías y P&ID; Gases medicinales; Hidrosanitario y gas; Concreto reforzado; Patología estructural; Vulnerabilidad sísmica; Diseño energético; Contención y taludes; Obras de infraestructura; Reconocimiento de vivienda; Sistemas e integración; Programación y software.",
+      "answer": "El catálogo publicado incluye: Recipientes ASME; Solar fotovoltaica; HVAC y MEP; Diseño eléctrico; Vehículos eléctricos y cargadores; Estructuras metálicas; Diseño mecánico; Planos de fabricación; Simulación CFD/FEA; Tuberías y P&ID; Gases medicinales; Hidrosanitario y gas; Concreto reforzado; Patología estructural; Vulnerabilidad sísmica; Diseño energético; Contención y taludes; Obras de infraestructura; Reconocimiento de vivienda; PCB y sistemas embebidos; Sistemas e integración; Programación y software.",
       "keywords": [
         "¿Qué servicios ofrece DISMEK?",
         "servicios",
@@ -2332,6 +2397,174 @@
         "vehiculos-electricos-y-cargadores"
       ],
       "url": "/servicios/vehiculos-electricos-y-cargadores.html"
+    },
+    {
+      "id": "service-diseno-pcb-sistemas-embebidos-01",
+      "question": "¿Pueden desarrollar solamente el diseño de la PCB?",
+      "answer": "Sí. El alcance puede limitarse al esquemático, PCB y archivos de fabricación, o ampliarse hasta fabricación, ensamblaje, firmware y pruebas. Las fases y entregables se acuerdan en la propuesta.",
+      "keywords": [
+        "¿Pueden desarrollar solamente el diseño de la PCB?",
+        "PCB y sistemas embebidos",
+        "PCB",
+        "placas electrónicas",
+        "circuitos electrónicos",
+        "cálculo electrónico",
+        "esquemáticos",
+        "Gerber",
+        "BOM",
+        "firmware",
+        "microcontroladores",
+        "sistemas embebidos",
+        "Arduino",
+        "ESP32",
+        "STM32",
+        "prototipos electrónicos",
+        "fabricación PCB"
+      ],
+      "related_services": [
+        "diseno-pcb-sistemas-embebidos"
+      ],
+      "url": "/servicios/diseno-pcb-sistemas-embebidos.html"
+    },
+    {
+      "id": "service-diseno-pcb-sistemas-embebidos-02",
+      "question": "¿Entregan archivos Gerber y BOM?",
+      "answer": "Sí, cuando forman parte del alcance contratado se entregan los archivos necesarios para fabricación y adquisición de componentes, con formatos y versiones identificados.",
+      "keywords": [
+        "¿Entregan archivos Gerber y BOM?",
+        "PCB y sistemas embebidos",
+        "PCB",
+        "placas electrónicas",
+        "circuitos electrónicos",
+        "cálculo electrónico",
+        "esquemáticos",
+        "Gerber",
+        "BOM",
+        "firmware",
+        "microcontroladores",
+        "sistemas embebidos",
+        "Arduino",
+        "ESP32",
+        "STM32",
+        "prototipos electrónicos",
+        "fabricación PCB"
+      ],
+      "related_services": [
+        "diseno-pcb-sistemas-embebidos"
+      ],
+      "url": "/servicios/diseno-pcb-sistemas-embebidos.html"
+    },
+    {
+      "id": "service-diseno-pcb-sistemas-embebidos-03",
+      "question": "¿Pueden fabricar la placa?",
+      "answer": "El proyecto puede incluir gestión de fabricación y suministro del prototipo según cantidades, tecnología, disponibilidad de componentes y condiciones acordadas. La fabricación física se cotiza y confirma de forma expresa.",
+      "keywords": [
+        "¿Pueden fabricar la placa?",
+        "PCB y sistemas embebidos",
+        "PCB",
+        "placas electrónicas",
+        "circuitos electrónicos",
+        "cálculo electrónico",
+        "esquemáticos",
+        "Gerber",
+        "BOM",
+        "firmware",
+        "microcontroladores",
+        "sistemas embebidos",
+        "Arduino",
+        "ESP32",
+        "STM32",
+        "prototipos electrónicos",
+        "fabricación PCB"
+      ],
+      "related_services": [
+        "diseno-pcb-sistemas-embebidos"
+      ],
+      "url": "/servicios/diseno-pcb-sistemas-embebidos.html"
+    },
+    {
+      "id": "service-diseno-pcb-sistemas-embebidos-04",
+      "question": "¿Trabajan con microcontroladores?",
+      "answer": "Sí. El desarrollo puede integrar microcontroladores, sensores, comunicaciones y firmware cuando el sistema lo requiera. La plataforma y sus interfaces se seleccionan según los requisitos confirmados.",
+      "keywords": [
+        "¿Trabajan con microcontroladores?",
+        "PCB y sistemas embebidos",
+        "PCB",
+        "placas electrónicas",
+        "circuitos electrónicos",
+        "cálculo electrónico",
+        "esquemáticos",
+        "Gerber",
+        "BOM",
+        "firmware",
+        "microcontroladores",
+        "sistemas embebidos",
+        "Arduino",
+        "ESP32",
+        "STM32",
+        "prototipos electrónicos",
+        "fabricación PCB"
+      ],
+      "related_services": [
+        "diseno-pcb-sistemas-embebidos"
+      ],
+      "url": "/servicios/diseno-pcb-sistemas-embebidos.html"
+    },
+    {
+      "id": "service-diseno-pcb-sistemas-embebidos-05",
+      "question": "¿Pueden partir de un prototipo Arduino o protoboard?",
+      "answer": "Sí. Se puede revisar un prototipo existente y convertirlo en un diseño electrónico documentado, dejando visibles las modificaciones, restricciones y requisitos pendientes.",
+      "keywords": [
+        "¿Pueden partir de un prototipo Arduino o protoboard?",
+        "PCB y sistemas embebidos",
+        "PCB",
+        "placas electrónicas",
+        "circuitos electrónicos",
+        "cálculo electrónico",
+        "esquemáticos",
+        "Gerber",
+        "BOM",
+        "firmware",
+        "microcontroladores",
+        "sistemas embebidos",
+        "Arduino",
+        "ESP32",
+        "STM32",
+        "prototipos electrónicos",
+        "fabricación PCB"
+      ],
+      "related_services": [
+        "diseno-pcb-sistemas-embebidos"
+      ],
+      "url": "/servicios/diseno-pcb-sistemas-embebidos.html"
+    },
+    {
+      "id": "service-diseno-pcb-sistemas-embebidos-06",
+      "question": "¿Hacen producción masiva?",
+      "answer": "La producción por lotes o series requiere una evaluación específica de cantidades, tecnología, abastecimiento, ensamblaje, pruebas y proveedor de fabricación. El desarrollo de un prototipo no implica capacidad ni compromiso de producción masiva.",
+      "keywords": [
+        "¿Hacen producción masiva?",
+        "PCB y sistemas embebidos",
+        "PCB",
+        "placas electrónicas",
+        "circuitos electrónicos",
+        "cálculo electrónico",
+        "esquemáticos",
+        "Gerber",
+        "BOM",
+        "firmware",
+        "microcontroladores",
+        "sistemas embebidos",
+        "Arduino",
+        "ESP32",
+        "STM32",
+        "prototipos electrónicos",
+        "fabricación PCB"
+      ],
+      "related_services": [
+        "diseno-pcb-sistemas-embebidos"
+      ],
+      "url": "/servicios/diseno-pcb-sistemas-embebidos.html"
     }
   ]
 }
