@@ -140,8 +140,8 @@
         "Matriz de coordinación y pendientes técnicos."
       ],
       "standards": [
-        "ASHRAE segun alcance",
-        "RITE o criterios locales si aplican",
+        "ASHRAE según alcance",
+        "Reglamentación colombiana de instalaciones térmicas, según uso y régimen aplicable",
         "Requisitos hospitalarios del proyecto",
         "Normas del cliente o interventoría"
       ],
@@ -238,7 +238,7 @@
         "NSR-10 cuando aplique",
         "AISC si el proyecto lo requiere",
         "Criterios del cliente o interventoría",
-        "Normas complementarias segun uso"
+        "Normas complementarias según uso"
       ],
       "software": [
         "SAP2000 o ETABS si aplica",
@@ -279,7 +279,7 @@
         "Planos de fabricación",
         "Lista de materiales",
         "Memoria o nota técnica de diseño",
-        "Archivos editables segun alcance"
+        "Archivos editables según alcance"
       ],
       "standards": [
         "Criterios de diseño mecánico definidos por el proyecto",
@@ -329,7 +329,7 @@
       ],
       "standards": [
         "Normas de dibujo técnico definidas por el cliente",
-        "Criterios de tolerancias segun fabricación",
+        "Criterios de tolerancias según fabricación",
         "Convenciones CAD del proyecto"
       ],
       "software": [
@@ -369,7 +369,7 @@
         "Postproceso, revisión de sensibilidad y reporte de resultados."
       ],
       "deliverables": [
-        "Modelo de simulación segun software",
+        "Modelo de simulación según software",
         "Reporte técnico",
         "Tablas y gráficas de resultados",
         "Conclusiones y limitaciones",
@@ -460,7 +460,7 @@
       "scope": [
         "Revisión de programa médico-arquitectónico y necesidades de puntos de consumo.",
         "Trazado de redes, coordinación con otras disciplinas y documentación de criterios.",
-        "Planos, detalles y listas de puntos, equipos o componentes segun alcance."
+        "Planos, detalles y listas de puntos, equipos o componentes según alcance."
       ],
       "deliverables": [
         "Planos de red",
@@ -470,7 +470,7 @@
         "Lista de pendientes de información hospitalaria"
       ],
       "standards": [
-        "Normativa hospitalaria aplicable segun jurisdicción",
+        "Normativa hospitalaria aplicable según jurisdicción",
         "Criterios del cliente o interventoría",
         "Requisitos de fabricantes y operación"
       ],
@@ -507,7 +507,7 @@
       ],
       "scope": [
         "Revisión de arquitectura, usos, aparatos, equipos y restricciones de instalación.",
-        "Diseño de redes hidráulicas, sanitarias, lluvias y gas segun alcance.",
+        "Diseño de redes hidráulicas, sanitarias, lluvias y gas según alcance.",
         "Planos, detalles, isométricos, memorias y coordinación con otras disciplinas."
       ],
       "deliverables": [
@@ -555,7 +555,7 @@
       ],
       "scope": [
         "Revisión de geometría, cargas, uso, suelo disponible y restricciones del proyecto.",
-        "Modelado, análisis y diseño de elementos estructurales segun alcance.",
+        "Modelado, análisis y diseño de elementos estructurales según alcance.",
         "Planos de refuerzo, detalles, despieces y memoria de cálculo."
       ],
       "deliverables": [
@@ -605,7 +605,7 @@
       "scope": [
         "Revisión de antecedentes, planos, fotografías, uso y cambios de la estructura.",
         "Inspección visual, registro de lesiones y clasificación de hallazgos.",
-        "Análisis técnico y recomendaciones segun información disponible."
+        "Análisis técnico y recomendaciones según información disponible."
       ],
       "deliverables": [
         "Informe técnico",
@@ -616,7 +616,7 @@
       ],
       "standards": [
         "NSR-10 cuando aplique",
-        "Guías de evaluación estructural segun alcance",
+        "Guías de evaluación estructural según alcance",
         "Criterios de interventoría o autoridad local"
       ],
       "software": [
@@ -650,12 +650,12 @@
       ],
       "scope": [
         "Revisión documental, levantamiento disponible y criterios de ocupación.",
-        "Modelado o evaluación estructural segun información y alcance contratado.",
+        "Modelado o evaluación estructural según información y alcance contratado.",
         "Informe de hallazgos, limitaciones, recomendaciones y próximos pasos."
       ],
       "deliverables": [
         "Informe de vulnerabilidad",
-        "Modelo o memoria segun alcance",
+        "Modelo o memoria según alcance",
         "Registro de información revisada",
         "Recomendaciones técnicas",
         "Lista de datos pendientes"
@@ -1027,55 +1027,39 @@
     },
     {
       "slug": "vehiculos-electricos-y-cargadores",
-      "title": "Vehículos eléctricos, cargadores y calidad de energía",
-      "summary": "Medimos durante varios días la demanda, la cargabilidad del transformador y la calidad de energía para evaluar con datos reales la instalación de cargadores u otras nuevas cargas.",
+      "title": "Viabilidad eléctrica para instalar cargadores de vehículos",
+      "summary": "Antes de comprar cargadores, contraste la potencia prevista y los horarios de uso con la demanda registrada de su instalación. Identificamos qué información falta para decidir si hace falta ampliar la infraestructura.",
       "url": "/servicios/vehiculos-electricos-y-cargadores.html",
       "keywords": [
         "Vehículos eléctricos y cargadores",
-        "vehículo eléctrico",
-        "carro eléctrico",
-        "movilidad eléctrica",
-        "electromovilidad",
-        "cargador eléctrico",
-        "cargadores eléctricos",
-        "estación de carga",
-        "punto de recarga",
-        "EVSE",
-        "analizador de redes",
-        "calidad de energía",
-        "demanda máxima",
-        "cargabilidad del transformador",
-        "sobrecarga",
-        "armónicos",
-        "THD",
-        "nueva carga",
-        "factibilidad eléctrica",
-        "parqueadero",
-        "flota"
+        "Viabilidad eléctrica para instalar cargadores de vehículos",
+        "Movilidad eléctrica",
+        "vehículos eléctricos",
+        "cargadores",
+        "recarga",
+        "Industria y logística",
+        "Oficinas y comercio",
+        "Propiedad horizontal",
+        "Flotas",
+        "Registros de demanda y hojas de cálculo",
+        "Curvas de operación de los cargadores"
       ],
       "scope": [
-        "Revisión de la potencia del transformador, diagramas disponibles, cargas existentes y características preliminares de los cargadores.",
-        "Definición del punto de medida e instalación segura del analizador de redes según las condiciones confirmadas del tablero.",
-        "Monitoreo continuo durante varios días para registrar el comportamiento real de la instalación.",
-        "Análisis de demanda, cargabilidad, sobrecargas, armónicos y variables de calidad de energía incluidas en el alcance."
+        "Revisión de transformador, unifilar, cargas y registros aportados.",
+        "Análisis de perfiles y demanda simultánea para los escenarios acordados.",
+        "Identificación de vacíos de medición y de restricciones del operador."
       ],
       "deliverables": [
-        "Registro consolidado de la medición realizada durante varios días.",
-        "Gráficas y tablas de demanda, cargabilidad, armónicos y hallazgos relevantes.",
-        "Informe técnico con resultados objetivos, condiciones observadas y limitaciones de la evaluación.",
-        "Concepto de viabilidad para los cargadores o nuevas cargas definidas, con recomendaciones para la siguiente etapa."
+        "Cuadro de demanda existente y escenarios de recarga.",
+        "Informe con supuestos, limitaciones y necesidades de verificación o diseño posterior."
       ],
       "standards": [
-        "RETIE vigente cuando aplique.",
-        "NTC 2050 cuando aplique.",
-        "Requisitos del operador de red y de la instalación evaluada.",
-        "Criterios técnicos del fabricante del cargador cuando estén disponibles."
+        "RETIE según alcance y vigencia.",
+        "Requisitos del operador de red y especificaciones documentadas del fabricante."
       ],
       "software": [
-        "Analizador de redes adecuado a la instalación y a las variables acordadas.",
-        "Sondas y accesorios de medición compatibles con el punto de conexión.",
-        "Herramientas de procesamiento, cálculo y elaboración de gráficas verificables.",
-        "Formatos de registro para documentar condiciones, fechas y limitaciones de la campaña."
+        "Registros de demanda y hojas de cálculo",
+        "Curvas de operación de los cargadores"
       ]
     }
   ],
@@ -1147,7 +1131,7 @@
     {
       "id": "general-cobertura",
       "question": "¿Atienden proyectos fuera de Bucaramanga?",
-      "answer": "Sí. El alcance puede trabajarse de forma remota o con coordinación puntual segun la información disponible y las necesidades del proyecto.",
+      "answer": "Sí. El alcance puede trabajarse de forma remota o con coordinación puntual según la información disponible y las necesidades del proyecto.",
       "keywords": [
         "¿Atienden proyectos fuera de Bucaramanga?",
         "cobertura",
@@ -1164,7 +1148,7 @@
     {
       "id": "general-servicios",
       "question": "¿Qué servicios ofrece DISMEK?",
-      "answer": "El catálogo publicado incluye: Recipientes ASME; Solar fotovoltaica; HVAC y MEP; Diseño eléctrico; Vehículos eléctricos y cargadores; Estructuras metálicas; Diseño mecánico; Planos de fabricación; Simulación CFD/FEA; Tuberías y P&ID; Gases medicinales; Hidrosanitario y gas; Concreto reforzado; Patología estructural; Vulnerabilidad sísmica; Diseño energético; Contención y taludes; Obras de infraestructura; Reconocimiento de vivienda; PCB y sistemas embebidos; Sistemas e integración; Programación y software.",
+      "answer": "El catálogo publicado incluye: Recipientes ASME; Solar fotovoltaica; HVAC y MEP; Diseño eléctrico; Estructuras metálicas; Diseño mecánico; Planos de fabricación; Simulación CFD/FEA; Tuberías y P&ID; Gases medicinales; Hidrosanitario y gas; Concreto reforzado; Patología estructural; Vulnerabilidad sísmica; Diseño energético; Contención y taludes; Obras de infraestructura; Reconocimiento de vivienda; PCB y sistemas embebidos; Sistemas e integración; Programación y software; Vehículos eléctricos y cargadores.",
       "keywords": [
         "¿Qué servicios ofrece DISMEK?",
         "servicios",
@@ -2235,170 +2219,6 @@
       "url": "/servicios/reconocimiento-vivienda-diagnostico.html"
     },
     {
-      "id": "service-sistemas-integracion-01",
-      "question": "¿Pueden integrar sistemas que ya están en operación?",
-      "answer": "Sí. Primero se revisan documentación, permisos, licencias, interfaces disponibles y riesgos de continuidad antes de definir la integración.",
-      "keywords": [
-        "¿Pueden integrar sistemas que ya están en operación?",
-        "Sistemas e integración",
-        "integración de sistemas",
-        "automatización",
-        "electrónica",
-        "sensores",
-        "control"
-      ],
-      "related_services": [
-        "sistemas-integracion"
-      ],
-      "url": "/servicios/sistemas-integracion.html"
-    },
-    {
-      "id": "service-sistemas-integracion-02",
-      "question": "¿Incluye seguridad de la información?",
-      "answer": "El alcance puede incluir autenticación, autorización, registro, protección de datos y requisitos verificables de seguridad. No se realizan pruebas sobre sistemas sin autorización expresa.",
-      "keywords": [
-        "¿Incluye seguridad de la información?",
-        "Sistemas e integración",
-        "integración de sistemas",
-        "automatización",
-        "electrónica",
-        "sensores",
-        "control"
-      ],
-      "related_services": [
-        "sistemas-integracion"
-      ],
-      "url": "/servicios/sistemas-integracion.html"
-    },
-    {
-      "id": "service-sistemas-integracion-03",
-      "question": "¿Qué se entrega antes de desarrollar?",
-      "answer": "Se puede entregar una fase de arquitectura con requisitos, diagramas, interfaces, criterios de aceptación, plan de pruebas y estimación de implementación.",
-      "keywords": [
-        "¿Qué se entrega antes de desarrollar?",
-        "Sistemas e integración",
-        "integración de sistemas",
-        "automatización",
-        "electrónica",
-        "sensores",
-        "control"
-      ],
-      "related_services": [
-        "sistemas-integracion"
-      ],
-      "url": "/servicios/sistemas-integracion.html"
-    },
-    {
-      "id": "service-programacion-desarrollo-software-01",
-      "question": "¿Desarrollan aplicaciones web y automatizaciones?",
-      "answer": "Sí. El alcance puede cubrir interfaces web, APIs, procesos automáticos, cálculos, reportes e integración con fuentes de datos existentes.",
-      "keywords": [
-        "¿Desarrollan aplicaciones web y automatizaciones?",
-        "Programación y software",
-        "software",
-        "programación",
-        "aplicaciones web",
-        "automatizaciones",
-        "integraciones",
-        "datos"
-      ],
-      "related_services": [
-        "programacion-desarrollo-software"
-      ],
-      "url": "/servicios/programacion-desarrollo-software.html"
-    },
-    {
-      "id": "service-programacion-desarrollo-software-02",
-      "question": "¿Entregan el código fuente?",
-      "answer": "La titularidad o licencia, el repositorio, las dependencias y los usos permitidos se definen expresamente en la propuesta y el contrato.",
-      "keywords": [
-        "¿Entregan el código fuente?",
-        "Programación y software",
-        "software",
-        "programación",
-        "aplicaciones web",
-        "automatizaciones",
-        "integraciones",
-        "datos"
-      ],
-      "related_services": [
-        "programacion-desarrollo-software"
-      ],
-      "url": "/servicios/programacion-desarrollo-software.html"
-    },
-    {
-      "id": "service-programacion-desarrollo-software-03",
-      "question": "¿Cómo se valida la seguridad?",
-      "answer": "Se acuerdan controles y pruebas según el riesgo. OWASP ASVS puede usarse como referencia; cualquier prueba sobre sistemas existentes requiere autorización escrita.",
-      "keywords": [
-        "¿Cómo se valida la seguridad?",
-        "Programación y software",
-        "software",
-        "programación",
-        "aplicaciones web",
-        "automatizaciones",
-        "integraciones",
-        "datos"
-      ],
-      "related_services": [
-        "programacion-desarrollo-software"
-      ],
-      "url": "/servicios/programacion-desarrollo-software.html"
-    },
-    {
-      "id": "service-vehiculos-electricos-y-cargadores-01",
-      "question": "¿Cómo determinan si la instalación puede recibir cargadores eléctricos?",
-      "answer": "Instalamos un analizador de redes durante varios días y evaluamos la demanda máxima, la cargabilidad del transformador, las sobrecargas, los armónicos y las demás variables definidas en el alcance.",
-      "keywords": [
-        "¿Cómo determinan si la instalación puede recibir cargadores eléctricos?",
-        "vehículos eléctricos",
-        "cargadores eléctricos",
-        "analizador de redes",
-        "demanda máxima",
-        "cargabilidad del transformador",
-        "viabilidad"
-      ],
-      "related_services": [
-        "vehiculos-electricos-y-cargadores"
-      ],
-      "url": "/servicios/vehiculos-electricos-y-cargadores.html"
-    },
-    {
-      "id": "service-vehiculos-electricos-y-cargadores-02",
-      "question": "¿Cuánto dura la medición para evaluar los cargadores?",
-      "answer": "Se mide durante varios días. La duración exacta se define según los ciclos operativos y la disponibilidad de la instalación para obtener un perfil representativo.",
-      "keywords": [
-        "¿Cuánto dura la medición para evaluar los cargadores?",
-        "vehículos eléctricos",
-        "cargadores eléctricos",
-        "varios días",
-        "periodo de medición",
-        "monitoreo continuo"
-      ],
-      "related_services": [
-        "vehiculos-electricos-y-cargadores"
-      ],
-      "url": "/servicios/vehiculos-electricos-y-cargadores.html"
-    },
-    {
-      "id": "service-vehiculos-electricos-y-cargadores-03",
-      "question": "¿Qué incluye el informe técnico de calidad de energía?",
-      "answer": "Incluye resultados medidos, tendencias, hallazgos, limitaciones y una evaluación técnica de la viabilidad para incorporar cargadores u otras nuevas cargas.",
-      "keywords": [
-        "¿Qué incluye el informe técnico de calidad de energía?",
-        "vehículos eléctricos",
-        "cargadores eléctricos",
-        "informe técnico",
-        "calidad de energía",
-        "armónicos",
-        "nuevas cargas"
-      ],
-      "related_services": [
-        "vehiculos-electricos-y-cargadores"
-      ],
-      "url": "/servicios/vehiculos-electricos-y-cargadores.html"
-    },
-    {
       "id": "service-diseno-pcb-sistemas-embebidos-01",
       "question": "¿Pueden desarrollar solamente el diseño de la PCB?",
       "answer": "Sí. El alcance puede limitarse al esquemático, PCB y archivos de fabricación, o ampliarse hasta fabricación, ensamblaje, firmware y pruebas. Las fases y entregables se acuerdan en la propuesta.",
@@ -2565,6 +2385,168 @@
         "diseno-pcb-sistemas-embebidos"
       ],
       "url": "/servicios/diseno-pcb-sistemas-embebidos.html"
+    },
+    {
+      "id": "service-sistemas-integracion-01",
+      "question": "¿Pueden integrar sistemas que ya están en operación?",
+      "answer": "Sí. Primero se revisan documentación, permisos, licencias, interfaces disponibles y riesgos de continuidad antes de definir la integración.",
+      "keywords": [
+        "¿Pueden integrar sistemas que ya están en operación?",
+        "Sistemas e integración",
+        "integración de sistemas",
+        "automatización",
+        "electrónica",
+        "sensores",
+        "control"
+      ],
+      "related_services": [
+        "sistemas-integracion"
+      ],
+      "url": "/servicios/sistemas-integracion.html"
+    },
+    {
+      "id": "service-sistemas-integracion-02",
+      "question": "¿Incluye seguridad de la información?",
+      "answer": "El alcance puede incluir autenticación, autorización, registro, protección de datos y requisitos verificables de seguridad. No se realizan pruebas sobre sistemas sin autorización expresa.",
+      "keywords": [
+        "¿Incluye seguridad de la información?",
+        "Sistemas e integración",
+        "integración de sistemas",
+        "automatización",
+        "electrónica",
+        "sensores",
+        "control"
+      ],
+      "related_services": [
+        "sistemas-integracion"
+      ],
+      "url": "/servicios/sistemas-integracion.html"
+    },
+    {
+      "id": "service-sistemas-integracion-03",
+      "question": "¿Qué se entrega antes de desarrollar?",
+      "answer": "Se puede entregar una fase de arquitectura con requisitos, diagramas, interfaces, criterios de aceptación, plan de pruebas y estimación de implementación.",
+      "keywords": [
+        "¿Qué se entrega antes de desarrollar?",
+        "Sistemas e integración",
+        "integración de sistemas",
+        "automatización",
+        "electrónica",
+        "sensores",
+        "control"
+      ],
+      "related_services": [
+        "sistemas-integracion"
+      ],
+      "url": "/servicios/sistemas-integracion.html"
+    },
+    {
+      "id": "service-programacion-desarrollo-software-01",
+      "question": "¿Desarrollan aplicaciones web y automatizaciones?",
+      "answer": "Sí. El alcance puede cubrir interfaces web, APIs, procesos automáticos, cálculos, reportes e integración con fuentes de datos existentes.",
+      "keywords": [
+        "¿Desarrollan aplicaciones web y automatizaciones?",
+        "Programación y software",
+        "software",
+        "programación",
+        "aplicaciones web",
+        "automatizaciones",
+        "integraciones",
+        "datos"
+      ],
+      "related_services": [
+        "programacion-desarrollo-software"
+      ],
+      "url": "/servicios/programacion-desarrollo-software.html"
+    },
+    {
+      "id": "service-programacion-desarrollo-software-02",
+      "question": "¿Entregan el código fuente?",
+      "answer": "La titularidad o licencia, el repositorio, las dependencias y los usos permitidos se definen expresamente en la propuesta y el contrato.",
+      "keywords": [
+        "¿Entregan el código fuente?",
+        "Programación y software",
+        "software",
+        "programación",
+        "aplicaciones web",
+        "automatizaciones",
+        "integraciones",
+        "datos"
+      ],
+      "related_services": [
+        "programacion-desarrollo-software"
+      ],
+      "url": "/servicios/programacion-desarrollo-software.html"
+    },
+    {
+      "id": "service-programacion-desarrollo-software-03",
+      "question": "¿Cómo se valida la seguridad?",
+      "answer": "Se acuerdan controles y pruebas según el riesgo. OWASP ASVS puede usarse como referencia; cualquier prueba sobre sistemas existentes requiere autorización escrita.",
+      "keywords": [
+        "¿Cómo se valida la seguridad?",
+        "Programación y software",
+        "software",
+        "programación",
+        "aplicaciones web",
+        "automatizaciones",
+        "integraciones",
+        "datos"
+      ],
+      "related_services": [
+        "programacion-desarrollo-software"
+      ],
+      "url": "/servicios/programacion-desarrollo-software.html"
+    },
+    {
+      "id": "service-vehiculos-electricos-y-cargadores-01",
+      "question": "¿Basta la factura mensual para definir cuántos cargadores instalar?",
+      "answer": "El consumo mensual no describe por sí solo la demanda simultánea. Se revisan los registros disponibles y su resolución antes de definir el análisis.",
+      "keywords": [
+        "¿Basta la factura mensual para definir cuántos cargadores instalar?",
+        "Vehículos eléctricos y cargadores",
+        "vehículos eléctricos",
+        "cargadores",
+        "movilidad eléctrica",
+        "recarga"
+      ],
+      "related_services": [
+        "vehiculos-electricos-y-cargadores"
+      ],
+      "url": "/servicios/vehiculos-electricos-y-cargadores.html"
+    },
+    {
+      "id": "service-vehiculos-electricos-y-cargadores-02",
+      "question": "¿Cuándo se requiere medir en sitio?",
+      "answer": "Si los datos no representan los periodos críticos, se delimita una campaña. La visita, su duración y la disponibilidad de equipos y personal se confirman por separado.",
+      "keywords": [
+        "¿Cuándo se requiere medir en sitio?",
+        "Vehículos eléctricos y cargadores",
+        "vehículos eléctricos",
+        "cargadores",
+        "movilidad eléctrica",
+        "recarga"
+      ],
+      "related_services": [
+        "vehiculos-electricos-y-cargadores"
+      ],
+      "url": "/servicios/vehiculos-electricos-y-cargadores.html"
+    },
+    {
+      "id": "service-vehiculos-electricos-y-cargadores-03",
+      "question": "¿La evaluación autoriza conectar los equipos?",
+      "answer": "La evaluación sirve para decidir el siguiente paso. El diseño, la instalación y las verificaciones correspondientes requieren sus propios responsables y alcances.",
+      "keywords": [
+        "¿La evaluación autoriza conectar los equipos?",
+        "Vehículos eléctricos y cargadores",
+        "vehículos eléctricos",
+        "cargadores",
+        "movilidad eléctrica",
+        "recarga"
+      ],
+      "related_services": [
+        "vehiculos-electricos-y-cargadores"
+      ],
+      "url": "/servicios/vehiculos-electricos-y-cargadores.html"
     }
   ]
 }

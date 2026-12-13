@@ -1,0 +1,55 @@
+.lead-form[hidden], .lead-form [hidden], .lead-preferences[hidden] { display: none !important; }
+.lead-form, .lead-form label, .lead-form input, .lead-form select, .lead-form textarea,
+.premium-contact-panel, .premium-contact-links > a { min-width: 0; max-width: 100%; overflow-wrap: anywhere; }
+.lead-form input, .lead-form select, .lead-form textarea { font: inherit; }
+.lead-form select { text-overflow: ellipsis; }
+.lead-form ::placeholder { color: #556673; opacity: 1; }
+.home-v3 .lead-form.proposal-form .field-grid, .lead-form .field-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  gap: 14px;
+}
+.lead-details { border-block: 1px solid #bacbd6; }
+.lead-details summary, .lead-preferences summary {
+  min-height: 44px; padding: 12px 0; cursor: pointer; font-weight: 750;
+}
+.lead-details .field-grid { margin: 4px 0 18px; }
+.lead-form p.lead-hint, .lead-form p.lead-mode {
+  margin: -4px 0 0; color: #405665; font-size: .9rem; line-height: 1.5;
+}
+.lead-form p.lead-mode { margin-top: 0; border-left: 3px solid #e45500; padding-left: 12px; }
+.lead-form .lead-check, .lead-preferences .lead-check {
+  display: grid; grid-template-columns: 24px minmax(0, 1fr); gap: 10px;
+  align-items: start; font-size: .9rem; line-height: 1.5; cursor: pointer;
+}
+.home-v3 .lead-form.proposal-form .lead-check, .lead-form .lead-check, .lead-preferences .lead-check {
+  font-weight: 550;
+}
+.home-v3 .lead-form.proposal-form .lead-check input, .lead-check input {
+  margin: 0; width: 22px; height: 22px; min-height: 22px; cursor: pointer; accent-color: #143f60;
+}
+.lead-form .lead-check a, .lead-form .lead-mail { color: #194d6f; text-decoration: underline; }
+.lead-form .form-actions, .home-v3 .lead-form .form-actions {
+  display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 0;
+}
+.lead-mail { display: inline-flex; align-items: center; font-weight: 700; min-height: 44px; }
+.lead-form .button { min-height: 46px; font: inherit; font-weight: 750; cursor: pointer; }
+.lead-form .button-primary { color: white; background-color: #a53700; border-color: #a53700; }
+.lead-form .button-primary:is(:hover,:focus-visible) { color: white; background-color: #832e00; }
+.lead-form .button-secondary { color: #102e46; border-color: #45677c; background: white; }
+.lead-form .button:disabled { opacity: .75; cursor: progress; }
+.lead-form .form-status { margin: 0; scroll-margin: 120px; }
+.lead-form .form-status:empty { display: none; }
+.lead-form .form-status.is-ok, .home-v3 .lead-form .form-status.is-ok { color: #066538; }
+.lead-form .form-status.is-error { color: #9d1c20; }
+.lead-form :focus-visible, .home-v3 .lead-form.proposal-form :focus-visible {
+  outline: 3px solid #166da8; outline-offset: 3px; scroll-margin-top: 115px;
+}
+.lead-preferences { max-width: 68ch; text-align: left; }
+.site-footer .lead-preferences .lead-check { color: inherit; }
+.lead-preferences :focus-visible { outline: 3px solid #ef9146; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .home-v3 .lead-form.proposal-form :is(input, select, textarea), .lead-form :is(input, select, textarea) {
+    font-size: 16px;
+  }
+  .lead-form .form-actions > * { width: 100%; justify-content: center; }
+}
