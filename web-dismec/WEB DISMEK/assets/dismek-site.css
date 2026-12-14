@@ -560,8 +560,9 @@ input:focus, textarea:focus, select:focus { outline: 3px solid rgba(47,95,126,0.
 .premium-action-primary:hover,.premium-action-primary:focus-visible { background:#bb4200; box-shadow:0 16px 34px rgba(217,79,0,.4); }
 .premium-action-secondary { color:#fff; border-color:rgba(255,255,255,.65); background:rgba(7,22,41,.42); }
 .premium-action-secondary:hover,.premium-action-secondary:focus-visible { background:rgba(255,255,255,.1); border-color:#fff; }
-.premium-icon-link { min-height:48px; display:inline-flex; align-items:center; gap:8px; padding:9px 12px; color:#fff; border-radius:9px; font-weight:750; }
-.premium-icon-link:hover,.premium-icon-link:focus-visible { background:rgba(255,255,255,.1); }
+.premium-social-row { display:flex; gap:10px; flex-wrap:wrap; }
+.premium-icon-link { min-height:48px; display:inline-flex; align-items:center; gap:6px; padding:9px; color:#fff; border:1px solid rgba(255,255,255,.35); border-radius:9px; background:rgba(7,22,41,.6); font-weight:750; }
+.premium-icon-link:hover,.premium-icon-link:focus-visible { background:var(--p-ink); border-color:#fff; }
 .premium-hero-controls { justify-self:end; display:flex; align-items:center; gap:12px; }
 .video-control { min-height:52px; display:inline-flex; align-items:center; gap:10px; padding:11px 15px; color:#fff; border:1px solid rgba(255,255,255,.45); border-radius:12px; background:rgba(7,22,41,.68); backdrop-filter:blur(12px); font:inherit; font-weight:750; }
 .video-control:hover,.video-control:focus-visible { border-color:#fff; background:rgba(7,22,41,.9); }
@@ -685,6 +686,7 @@ input:focus, textarea:focus, select:focus { outline: 3px solid rgba(47,95,126,0.
 .premium-dialog-grid.is-text-only { grid-template-columns:1fr; }
 .premium-dialog-media { min-height:100%; background:#132b45; }
 .premium-dialog-media img { width:100%; height:100%; min-height:640px; object-fit:cover; }
+.premium-dialog-media img[src$="/gases-medicinales.webp"] { object-position:31% center; }
 .premium-dialog-content { padding:42px 40px 34px; overflow:auto; max-height:90vh; }
 .premium-dialog-tag { color:var(--p-orange-bright); text-transform:uppercase; letter-spacing:.09em; font-size:.72rem; font-weight:900; }
 .premium-dialog h2 { margin:8px 50px 12px 0; color:#fff; font-size:clamp(2rem,3vw,3rem); }
@@ -699,8 +701,6 @@ input:focus, textarea:focus, select:focus { outline: 3px solid rgba(47,95,126,0.
 .home-v3 .site-footer { position:relative; background:#041321; }
 .home-v3 .site-footer::after { content:""; position:absolute; inset:0; opacity:.07; pointer-events:none; background-image:linear-gradient(rgba(83,154,220,.4) 1px,transparent 1px),linear-gradient(90deg,rgba(83,154,220,.4) 1px,transparent 1px); background-size:72px 72px; }
 .home-v3 .site-footer .container { position:relative; z-index:1; }
-.premium-social-row { display:flex; gap:10px; flex-wrap:wrap; margin-top:18px; }
-.premium-social-row a { min-height:44px; display:inline-flex; align-items:center; gap:8px; padding:8px 12px; border:1px solid rgba(255,255,255,.24); border-radius:9px; color:#fff; }
 .home-v3 .whatsapp-float { background:var(--p-green); width:58px; height:58px; box-shadow:0 14px 36px rgba(22,137,68,.34); }
 .home-v3 .whatsapp-float:hover,.home-v3 .whatsapp-float:focus-visible { transform:translateY(-3px) scale(1.04); }
 .premium-back-top { position:fixed; left:22px; bottom:22px; z-index:900; width:48px; height:48px; display:grid; place-items:center; border:0; border-radius:50%; color:#fff; background:var(--p-ink); box-shadow:0 12px 28px rgba(0,0,0,.24); opacity:0; visibility:hidden; transform:translateY(8px); transition:.2s ease; }
@@ -736,7 +736,7 @@ input:focus, textarea:focus, select:focus { outline: 3px solid rgba(47,95,126,0.
   .premium-hero-copy>p { font-size:1rem; }
   .premium-hero-actions { display:grid; grid-template-columns:1fr 1fr; }
   .premium-action { width:100%; }
-  .premium-icon-link { justify-content:center; border:1px solid rgba(255,255,255,.25); }
+  .premium-icon-link { flex:1; justify-content:center; }
   .premium-hero-controls { position:absolute; right:16px; bottom:74px; }
   .video-control { width:48px; padding:0; justify-content:center; }
   .video-control span[data-video-label] { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); }
@@ -767,6 +767,7 @@ input:focus, textarea:focus, select:focus { outline: 3px solid rgba(47,95,126,0.
 }
 @media (max-width:460px) {
   .premium-hero-actions { grid-template-columns:1fr; }
+  .premium-hero-actions .premium-action { padding-inline:12px; }
   .premium-proof-strip,.premium-project-grid,.premium-team-grid { grid-template-columns:1fr; }
   .premium-project:nth-child(n+5) { display:none; }
 }
