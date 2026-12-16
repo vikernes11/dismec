@@ -795,6 +795,16 @@ body:has(.main-nav.is-open) :is(.whatsapp-float,.vikers) { visibility:hidden; }
 .premium-hero h1 { font-size:clamp(3.2rem,5.25vw,5.4rem); line-height:1.015; text-wrap:balance; }
 .premium-hero .accent { color:#ff893e; }
 .premium-hero-actions a,.premium-nav-cta,.premium-action:hover { color:#fff; }
+.premium-hero-actions .premium-social-row { flex-basis:100%; }
+.brand-mark img, .footer-logo img { border-radius:50%; }
+@media (max-width:760px) {
+  .premium-social-row { grid-column:1/-1; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; }
+  .premium-social-row .premium-icon-link { padding-inline:3px; gap:4px; font-size:clamp(.75rem,3.4vw,.92rem); }
+  .premium-social-row .premium-icon-link svg { width:16px; height:16px; }
+}
+@media (max-width:359px) {
+  .premium-social-row .premium-icon-link { flex-direction:column; padding-block:6px; }
+}
 .premium-hero-controls { position:absolute; bottom:34px; left:max(24px, (100% - 1320px) / 2); right:auto; }
 .video-control { border-radius:100px; min-height:44px; font-size:.86rem; }
 .premium-header { background:linear-gradient(rgba(3,14,28,.86),rgba(3,14,28,.42)); }
