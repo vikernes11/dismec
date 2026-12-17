@@ -19,7 +19,9 @@ export function contexto(search, listas) {
 }
 export function enlace(canal, base, tema, tipo, publico) {
   const saludo =
-    "Hola, Academia DISMEK. " + tipo + " · " + tema + " · " + publico + ".";
+    "Hola, Academia DISMEK. " +
+    [tipo, tema, publico].filter(Boolean).join(" · ") +
+    ".";
   if (canal === "whatsapp") {
     const url = new URL(base);
     if (

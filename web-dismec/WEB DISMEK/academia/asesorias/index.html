@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asesorías de ingeniería y proyectos guiados | Academia DISMEK</title>
-<meta name="description" content="Elige una asesoría para entender tu balance, circuito, simulación, diseño mecánico o pregunta de investigación. Revisa los requisitos y el método.">
+<meta name="description" content="Consulta horarios y explora las áreas de ingeniería, matemáticas, software e investigación. Elige tu tema y revisa tu ejercicio con Daniel Méndez.">
 <meta name="robots" content="index,follow">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#00695F">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'">
 <link rel="canonical" href="https://dismek.co/academia/asesorias/">
 <meta property="og:title" content="Asesorías de ingeniería y proyectos guiados | Academia DISMEK">
-<meta property="og:description" content="Elige una asesoría para entender tu balance, circuito, simulación, diseño mecánico o pregunta de investigación. Revisa los requisitos y el método.">
+<meta property="og:description" content="Consulta horarios y explora las áreas de ingeniería, matemáticas, software e investigación. Elige tu tema y revisa tu ejercicio con Daniel Méndez.">
 <meta property="og:url" content="https://dismek.co/academia/asesorias/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
@@ -28,9 +28,10 @@
 <link rel="manifest" href="/academia/site.webmanifest">
 <link rel="preload" href="/academia/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/academia/assets/academia.css">
+<link rel="stylesheet" href="/academia/assets/areas.css">
 <link rel="stylesheet" href="/academia/assets/imprimir.css" media="print">
 <script type="module" blocking="render" src="/academia/assets/sitio.js"></script>
-</head>
+<script type="module" src="/academia/assets/areas.js"></script></head>
 <body>
 <a class="skip" href="#principal">Saltar al contenido</a>
 <header class="top">
@@ -61,10 +62,12 @@
 </svg>Inicio</a>
 <span aria-hidden="true">/</span><span aria-current="page">Asesorías</span></nav>
     <h1>Asesorías de ingeniería</h1>
-    <p class="lead">Revisa tu intento con Daniel Méndez, resuelve una variante y llévate una hoja de trabajo para practicar por tu cuenta.</p>
+    <p class="lead">Trae a tu sesión con Daniel Méndez un ejercicio, una simulación o el avance de tu proyecto. Revisa el procedimiento y practica con una variante.</p>
     <div class="session-fee"><span class="fee-amount">$40.000 COP</span> <span>Sesión individual virtual · 60 min</span></div>
     <div class="actions"><a class="btn primary" href="/academia/solicitar/?tema=orientacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias#consulta" >Elegir horario<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
 <path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a><a class="go" href="#areas">Ver las 14 áreas <svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m5 9 7 7 7-7"/>
 </svg></a></div>
   </div>
   <section class="sheet schedule" aria-labelledby="agenda">
@@ -82,6 +85,549 @@
     <div class="office-hours"><strong>Atención por WhatsApp y correo</strong><p>Lunes a viernes hábiles, de 5:30 a 5:45 p. m.</p></div>
   </section>
 </div></section>
+<section class="wrap directory" id="areas" aria-labelledby="areas-titulo" tabindex="-1">
+  <div class="directory-heading">
+    <div>
+      <h2 id="areas-titulo">Encuentra tu tema</h2>
+      <p>Explora 14 áreas de asesoría y prueba un ejercicio de cada una.</p>
+    </div>
+    <div role="search" class="area-filter" hidden>
+      <label for="buscar-temas" class="sr">Buscar por materia, programa o servicio</label>
+      <svg aria-hidden="true" width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="10" cy="10" r="6.8"/><path d="m15 15 6 6"/>
+</svg>
+      <input id="buscar-temas" type="search" autocomplete="off" maxlength="100" spellcheck="false" placeholder="Materia, programa o tema" aria-controls="resultados">
+      <button type="button" class="reset-search" aria-label="Borrar búsqueda" hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 5l14 14M5 19 19 5"/>
+</svg></button>
+    </div>
+  </div>
+  <div class="area-suggestions" hidden>
+    <span>Prueba con</span>
+    <button type="button" aria-pressed="false">Geotecnia</button>
+    <button type="button" aria-pressed="false">ANSYS</button>
+    <button type="button" aria-pressed="false">Cálculo</button>
+    <button type="button" aria-pressed="false">Tesis</button>
+    <button type="button" aria-pressed="false">APA 7</button>
+  </div>
+  <p class="result-count" aria-live="polite" role="status" aria-atomic="true"></p>
+  <div id="resultados" hidden>
+    <p class="no-results" hidden>Prueba con otra palabra o <a href="/academia/solicitar/?tema=orientacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias">describe tu duda a Daniel</a>.</p>
+    <div class="match-groups"></div>
+  </div>
+  <div class="directory-default">
+    <ul class="discipline-list">
+      <li>
+        <a href="/academia/asesorias/mecanica/" data-area-link="mecanica">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <path d="M23 5h10l1 6 5 2 6-3 6 8-5 5 1 6 5 3-3 10-7-1-4 4-1 6H19l-1-6-4-4-7 1-3-10 5-3 1-6-5-5 6-8 6 3 5-2Z" class="wash"/>
+  <circle cx="28" cy="28" r="12" fill="white"/><circle cx="28" cy="28" r="5" class="amber"/>
+</svg>
+          <span><strong>Mecánica</strong><small>Estática, fluidos y diseño</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/civil/" data-area-link="civil">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <path d="M3 39h50v4H3zM18 48V10h3v38m14 0V10h3v38" class="wash"/>
+  <path d="M4 34Q14 29 19 12Q28 38 37 12Q41 27 52 34M8 32v7m5-11v11m12-17v17m6-17v17m12-11v11m5-7v7"/>
+  <path class="amber" d="M5 48q5-3 10 0t10 0 10 0 10 0h6"/>
+</svg>
+          <span><strong>Civil</strong><small>Estructuras, suelos e hidráulica</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/electrica/" data-area-link="electrica">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <path class="wash" d="M18 50 26 6h4l8 44M11 17h34l-14-6m0 0H25l-14 6M6 29h44l-16-7H22L6 29M21 30l15 13H20l14-13m-10-12 9 10m-1-10-10 10M15 50h26"/>
+  <path class="amber" d="M12 18v5m32-5v5M7 30v6m42-6v6"/>
+</svg>
+          <span><strong>Eléctrica</strong><small>Circuitos, máquinas y potencia</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/electronica/" data-area-link="electronica">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <path d="M17 6v8m7-8v8m8-8v8m7-8v8m-22 28v8m7-8v8m8-8v8m7-8v8M6 17h8m-8 7h8m-8 8h8m-8 7h8m28-22h8m-8 7h8m-8 8h8m-8 7h8"/>
+  <rect x="13" y="13" width="30" height="30" rx="4" class="wash"/><rect x="21" y="21" width="14" height="14" rx="2" fill="white"/><circle class="amber" cx="18" cy="18" r="1"/>
+</svg>
+          <span><strong>Electrónica</strong><small>Sensores, control y PCB</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/sistemas/" data-area-link="sistemas">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <rect x="5" y="8" width="46" height="37" rx="4" class="wash"/><path d="M5 17h46M12 13h1m5 0h1M12 30l8-6m-8 6 8 6m16-12 8 6-8 6"/><path class="amber" d="m31 22-6 16"/>
+</svg>
+          <span><strong>Sistemas y software</strong><small>Programación, datos e IA</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/telecomunicaciones/" data-area-link="telecomunicaciones">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <path class="wash" d="M9 14a24 24 0 0 0 33 33L9 14Z" transform="translate(0 -7)"/>
+  <path d="M26 24 34 16M10 49h28M23 39l-6 10m12-8 4 8"/>
+  <circle cx="35" cy="15" r="3"/><path class="amber" d="M36 6a10 10 0 0 1 9 9M38 2a15 15 0 0 1 13 13"/>
+</svg>
+          <span><strong>Telecomunicaciones</strong><small>Redes, señales y comunicaciones</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/renovables/" data-area-link="renovables">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <circle class="amber" cx="40" cy="13" r="6"/><path class="amber" d="M40 3v1m10 9h1M30 13h-1m4-7-1-1m16 0-1 1m1 15-1-1"/>
+  <path class="wash" d="M12 19h29l10 22H3z"/><path d="m22 19-4 22m13-22 5 22M8 30h38M27 41v8m-10 0h20"/>
+</svg>
+          <span><strong>Energías renovables</strong><small>Solar, eólica y almacenamiento</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/industrial/" data-area-link="industrial">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <path class="wash" d="M5 47V23l14-9v12l14-9v10l8-5L42 7h6l3 40Z"/><path d="M6 31h44M12 47V36h10v11"/>
+  <path class="amber" d="M30 37h3v4h-3zm10 0h3v4h-3z"/>
+</svg>
+          <span><strong>Industrial</strong><small>Optimización, costos y calidad</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/aeronautica/" data-area-link="aeronautica">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <path class="wash" d="M46 5q10-2 3 8L37 25l3 19-4 4-9-16-11 9-1 8-3 2-3-8-7-3 3-3 7 1 10-12-17-9 4-4 20 4z"/>
+  <path class="amber" d="m42 12 2 2M25 26l8-8"/>
+</svg>
+          <span><strong>Aeronáutica</strong><small>Aerodinámica, propulsión y FEA</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/quimica/" data-area-link="quimica">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <path class="wash" d="M10 34q7-5 16 0t16 0l6 10q2 5-4 5H11q-6 0-4-5z"/>
+  <path d="M19 6h18M22 6v14L6 44q-2 6 5 6h34q7 0 5-6L34 20V6M22 15h6m-9 10h8"/><circle cx="30" cy="40" r="2" class="amber"/><circle cx="20" cy="38" r="3" class="amber"/>
+</svg>
+          <span><strong>Química y procesos</strong><small>Balances, transporte y P&amp;ID</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/materiales/" data-area-link="materiales">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <path class="wash" d="m28 4 21 12v24L28 52 7 40V16Z"/><path d="m7 16 21 12 21-12M28 28v24M7 28l21-12 21 12M17 10l21 12v24M38 10 17 22v24"/>
+  <g class="amber" fill="white"><circle cx="7" cy="16" r="3"/><circle cx="49" cy="16" r="3"/><circle cx="28" cy="28" r="4"/></g>
+</svg>
+          <span><strong>Metalurgia, materiales y minas</strong><small>Ensayos, fases y mecánica de rocas</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+      <li>
+        <a href="/academia/asesorias/ciencias/" data-area-link="ciencias">
+          <svg class="area-symbol" aria-hidden="true" viewBox="0 0 56 56" width="52" height="52" stroke-width="2.15" stroke-linejoin="round" stroke-linecap="round" fill="none" stroke="currentColor">
+  <path d="M4 42h47l-4-4m4 4-4 4M28 51V5l-4 5m4-5 4 5" />
+  <path class="amber" d="M7 11Q28 71 49 11"/><circle cx="28" cy="41" r="3" class="wash"/>
+</svg>
+          <span><strong>Ciencias básicas y matemáticas</strong><small>Cálculo, física y estadística</small></span><svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg>
+        </a>
+      </li>
+    </ul>
+    <div class="area-features">
+      <a href="/academia/asesorias/software/" data-area-link="software">
+        <span><strong>Software de ingeniería <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></strong>
+        <small>25 herramientas de diseño, simulación y cálculo</small></span>
+        <svg class="feature-art" width="184" height="120" viewBox="0 0 184 120" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M26 92V24q0-5 5-5h117q6 0 6 5v68M13 93h154l-8 7H21z" fill="#fff"/>
+  <path d="M34 85V27h112v58ZM80 96h20" class="wash"/>
+  <path d="M45 35h15m-15 6h8m-8 6h4M134 64v12h-12m12 0-6-6" opacity=".7"/>
+  <g transform="translate(63 28)">
+    <path d="m0 40 31 15 30-15v-6L48 28V6L36 0 7 14v22L0 40Z" fill="white"/>
+    <path d="m7 14 12 6 29-14M19 20v21l12 7 30-14M31 48v7M7 36l12 5" />
+    <ellipse cx="34" cy="23" rx="7" ry="10" transform="rotate(30 34 23)" class="amber"/>
+  </g>
+  <path class="amber" d="M165 28h10m-5-5v10M12 70h5m-2.5-2.5v5"/>
+</svg>
+
+      </a>
+      <a href="/academia/asesorias/apoyo-academico/" data-area-link="apoyo-academico">
+        <span><strong>Apoyo académico y tesis <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></strong>
+        <small>Parciales, investigación, informes y normas</small></span>
+        <svg class="feature-art" width="184" height="120" viewBox="0 0 184 120" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m23 30 83-9 8 73-83 10z" fill="white"/>
+  <path d="M44 13h78l18 18v63H44Z" fill="white"/><path d="M122 13v18h18M55 26h33m-33 7h24M55 77h27m-27 6h36"/>
+  <path class="wash" d="M56 67V55h8v12zm13 0V47h8v20zm13 0V39h8v28z"/>
+  <g stroke-width="2.5">
+    <circle cx="119" cy="60" r="25" fill="#fff6eb"/><circle cx="119" cy="60" r="20" fill="white"/>
+    <path d="m137 78 23 23" stroke-width="8"/><path d="m141 82 19 19" stroke="#fff6eb" stroke-width="3"/>
+    <path class="amber" d="m105 64 8-9 7 6 11-12"/>
+  </g>
+  <path class="amber" d="M19 56h8m-4-4v8m130-38h10m-5-5v10"/>
+</svg>
+
+      </a>
+    </div>
+  </div>
+  <template id="indice-temas">
+    <section class="result-group" data-area="mecanica">
+      <h3><a href="/academia/asesorias/mecanica/">Ingeniería mecánica <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Mecánica y diseño"><a href="/academia/solicitar/?tema=mecanica-estatica-dinamica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Estática y dinámica</span> <small>Consultar</small></a></li>
+        <li data-group="Mecánica y diseño"><a href="/academia/solicitar/?tema=mecanica-resistencia-mecanica-materiales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Resistencia y mecánica de materiales</span> <small>Consultar</small></a></li>
+        <li data-group="Mecánica y diseño"><a href="/academia/solicitar/?tema=mecanica-diseno-elementos-maquinas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Diseño de elementos de máquinas</span> <small>Consultar</small></a></li>
+        <li data-group="Mecánica y diseño"><a href="/academia/solicitar/?tema=mecanica-diseno-mecanico&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Diseño mecánico</span> <small>Consultar</small></a></li>
+        <li data-group="Mecánica y diseño"><a href="/academia/solicitar/?tema=mecanica-mecanismos-cinematica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Mecanismos y cinemática</span> <small>Consultar</small></a></li>
+        <li data-group="Mecánica y diseño"><a href="/academia/solicitar/?tema=mecanica-vibraciones-mecanicas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Vibraciones mecánicas</span> <small>Consultar</small></a></li>
+        <li data-group="Energía y fluidos" data-alias="termodinámica 1 2"><a href="/academia/solicitar/?tema=mecanica-termodinamica-i-ii&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Termodinámica I y II</span> <small>Consultar</small></a></li>
+        <li data-group="Energía y fluidos"><a href="/academia/solicitar/?tema=mecanica-mecanica-fluidos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Mecánica de fluidos</span> <small>Consultar</small></a></li>
+        <li data-group="Energía y fluidos"><a href="/academia/solicitar/?tema=mecanica-transferencia-calor&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Transferencia de calor</span> <small>Consultar</small></a></li>
+        <li data-group="Energía y fluidos"><a href="/academia/solicitar/?tema=mecanica-maquinas-termicas-hidraulicas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Máquinas térmicas e hidráulicas</span> <small>Consultar</small></a></li>
+        <li data-group="Energía y fluidos"><a href="/academia/solicitar/?tema=mecanica-sistemas-hidraulicos-neumaticos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas hidráulicos y neumáticos</span> <small>Consultar</small></a></li>
+        <li data-group="Energía y fluidos" data-alias="climatización"><a href="/academia/solicitar/?tema=mecanica-refrigeracion-aire&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Refrigeración y aire acondicionado (HVAC)</span> <small>Consultar</small></a></li>
+        <li data-group="Energía y fluidos"><a href="/academia/solicitar/?tema=mecanica-sistemas-generacion-energia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas de generación de energía</span> <small>Consultar</small></a></li>
+        <li data-group="Modelado y simulación" data-alias="MEF FEM análisis estructural"><a href="/academia/solicitar/?tema=mecanica-metodo-elementos-finitos-fea&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Método de elementos finitos (FEA)</span> <small>Consultar</small></a></li>
+        <li data-group="Modelado y simulación" data-alias="simulación de fluidos"><a href="/academia/solicitar/?tema=mecanica-dinamica-fluidos-computacional&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Dinámica de fluidos computacional (CFD)</span> <small>Consultar</small></a></li>
+        <li data-group="Modelado y simulación"><a href="/academia/solicitar/?tema=mecanica-modelado-cad-simulacion-cae&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Modelado CAD y simulación CAE</span> <small>Consultar</small></a></li>
+        <li data-group="Modelado y simulación"><a href="/academia/solicitar/?tema=mecanica-manufactura-asistida-computador&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Manufactura asistida por computador (CAM)</span> <small>Consultar</small></a></li>
+        <li data-group="Modelado y simulación"><a href="/academia/solicitar/?tema=mecanica-dibujo-tecnico-interpretacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Dibujo técnico e interpretación de planos</span> <small>Consultar</small></a></li>
+        <li data-group="Materiales y producción"><a href="/academia/solicitar/?tema=mecanica-procesos-manufactura&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Procesos de manufactura</span> <small>Consultar</small></a></li>
+        <li data-group="Materiales y producción"><a href="/academia/solicitar/?tema=mecanica-ciencia-ingenieria-materiales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Ciencia e ingeniería de materiales</span> <small>Consultar</small></a></li>
+        <li data-group="Materiales y producción"><a href="/academia/solicitar/?tema=mecanica-mantenimiento-industrial&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Mantenimiento industrial</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="civil">
+      <h3><a href="/academia/asesorias/civil/">Ingeniería civil <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Estructuras"><a href="/academia/solicitar/?tema=civil-estatica-resistencia-materiales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Estática y resistencia de materiales</span> <small>Consultar</small></a></li>
+        <li data-group="Estructuras" data-alias="vigas cerchas"><a href="/academia/solicitar/?tema=civil-analisis-estructural&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Análisis estructural</span> <small>Consultar</small></a></li>
+        <li data-group="Estructuras" data-alias="acero hormigón"><a href="/academia/solicitar/?tema=civil-estructuras-metalicas-concreto&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de estructuras metálicas y de concreto</span> <small>Consultar</small></a></li>
+        <li data-group="Estructuras"><a href="/academia/solicitar/?tema=civil-metodos-matriciales-aplicados&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Métodos matriciales aplicados a estructuras</span> <small>Consultar</small></a></li>
+        <li data-group="Suelos, vías y terreno"><a href="/academia/solicitar/?tema=civil-mecanica-suelos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Mecánica de suelos</span> <small>Consultar</small></a></li>
+        <li data-group="Suelos, vías y terreno"><a href="/academia/solicitar/?tema=civil-geotecnia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Geotecnia</span> <small>Consultar</small></a></li>
+        <li data-group="Suelos, vías y terreno"><a href="/academia/solicitar/?tema=civil-diseno-analisis-pavimentos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Diseño y análisis de pavimentos</span> <small>Consultar</small></a></li>
+        <li data-group="Suelos, vías y terreno"><a href="/academia/solicitar/?tema=civil-topografia-representacion-terrenos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Topografía y representación de terrenos</span> <small>Consultar</small></a></li>
+        <li data-group="Agua y saneamiento"><a href="/academia/solicitar/?tema=civil-hidraulica-general-aplicada&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Hidráulica general y aplicada</span> <small>Consultar</small></a></li>
+        <li data-group="Agua y saneamiento"><a href="/academia/solicitar/?tema=civil-hidrologia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Hidrología</span> <small>Consultar</small></a></li>
+        <li data-group="Agua y saneamiento"><a href="/academia/solicitar/?tema=civil-hidrogeologia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Hidrogeología</span> <small>Consultar</small></a></li>
+        <li data-group="Agua y saneamiento" data-alias="canales flujo uniforme"><a href="/academia/solicitar/?tema=civil-hidraulica-canales-abiertos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Hidráulica de canales abiertos</span> <small>Consultar</small></a></li>
+        <li data-group="Agua y saneamiento"><a href="/academia/solicitar/?tema=civil-diseno-redes-acueducto&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Diseño de redes de acueducto y alcantarillado</span> <small>Consultar</small></a></li>
+        <li data-group="Agua y saneamiento"><a href="/academia/solicitar/?tema=civil-instalaciones-hidrosanitarias&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Instalaciones hidrosanitarias</span> <small>Consultar</small></a></li>
+        <li data-group="Agua y saneamiento"><a href="/academia/solicitar/?tema=civil-sistemas-drenaje-pluvial&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas de drenaje pluvial</span> <small>Consultar</small></a></li>
+        <li data-group="Planos y obra"><a href="/academia/solicitar/?tema=civil-modelado-bim&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Modelado BIM</span> <small>Consultar</small></a></li>
+        <li data-group="Planos y obra"><a href="/academia/solicitar/?tema=civil-presupuestos-cantidades-obra&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Presupuestos y cantidades de obra</span> <small>Consultar</small></a></li>
+        <li data-group="Planos y obra"><a href="/academia/solicitar/?tema=civil-interpretacion-elaboracion-planos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Interpretación y elaboración de planos</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="electrica">
+      <h3><a href="/academia/asesorias/electrica/">Ingeniería eléctrica <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Circuitos y sistemas" data-alias="circuitos 1 2"><a href="/academia/solicitar/?tema=electrica-circuitos-electricos-i-ii&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Circuitos eléctricos I y II</span> <small>Consultar</small></a></li>
+        <li data-group="Circuitos y sistemas" data-alias="corriente alterna continua CA CC"><a href="/academia/solicitar/?tema=electrica-analisis-circuitos-ac-dc&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Análisis de circuitos AC y DC</span> <small>Consultar</small></a></li>
+        <li data-group="Circuitos y sistemas"><a href="/academia/solicitar/?tema=electrica-metodos-nodos-mallas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Métodos de nodos y mallas</span> <small>Consultar</small></a></li>
+        <li data-group="Circuitos y sistemas"><a href="/academia/solicitar/?tema=electrica-sistemas-monofasicos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas monofásicos y trifásicos</span> <small>Consultar</small></a></li>
+        <li data-group="Circuitos y sistemas"><a href="/academia/solicitar/?tema=electrica-interpretacion-diagramas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Interpretación de diagramas unifilares</span> <small>Consultar</small></a></li>
+        <li data-group="Máquinas y potencia"><a href="/academia/solicitar/?tema=electrica-maquinas-electricas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Máquinas eléctricas</span> <small>Consultar</small></a></li>
+        <li data-group="Máquinas y potencia"><a href="/academia/solicitar/?tema=electrica-transformadores&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Transformadores</span> <small>Consultar</small></a></li>
+        <li data-group="Máquinas y potencia"><a href="/academia/solicitar/?tema=electrica-sistemas-electricos-potencia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de sistemas eléctricos de potencia</span> <small>Consultar</small></a></li>
+        <li data-group="Máquinas y potencia"><a href="/academia/solicitar/?tema=electrica-flujo-carga&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Flujo de carga</span> <small>Consultar</small></a></li>
+        <li data-group="Máquinas y potencia"><a href="/academia/solicitar/?tema=electrica-analisis-cortocircuito&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Análisis de cortocircuito</span> <small>Consultar</small></a></li>
+        <li data-group="Máquinas y potencia"><a href="/academia/solicitar/?tema=electrica-correccion-factor-potencia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Corrección del factor de potencia</span> <small>Consultar</small></a></li>
+        <li data-group="Máquinas y potencia"><a href="/academia/solicitar/?tema=electrica-calidad-energia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Calidad de energía</span> <small>Consultar</small></a></li>
+        <li data-group="Instalaciones y protección"><a href="/academia/solicitar/?tema=electrica-instalaciones-electricas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Instalaciones eléctricas</span> <small>Consultar</small></a></li>
+        <li data-group="Instalaciones y protección"><a href="/academia/solicitar/?tema=electrica-dimensionamiento-conductores&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Dimensionamiento de conductores y protecciones</span> <small>Consultar</small></a></li>
+        <li data-group="Instalaciones y protección"><a href="/academia/solicitar/?tema=electrica-sistemas-puesta-tierra&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas de puesta a tierra</span> <small>Consultar</small></a></li>
+        <li data-group="Conversión y control"><a href="/academia/solicitar/?tema=electrica-electronica-potencia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Electrónica de potencia</span> <small>Consultar</small></a></li>
+        <li data-group="Conversión y control" data-alias="paneles solares"><a href="/academia/solicitar/?tema=electrica-sistemas-solares-fotovoltaicos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas solares fotovoltaicos</span> <small>Consultar</small></a></li>
+        <li data-group="Conversión y control"><a href="/academia/solicitar/?tema=electrica-automatizacion-control&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Automatización y control eléctrico</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="electronica">
+      <h3><a href="/academia/asesorias/electronica/">Ingeniería electrónica <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Electrónica analógica y potencia"><a href="/academia/solicitar/?tema=electronica-electronica-analogica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Electrónica analógica y digital</span> <small>Consultar</small></a></li>
+        <li data-group="Electrónica analógica y potencia"><a href="/academia/solicitar/?tema=electronica-analisis-circuitos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Análisis de circuitos electrónicos</span> <small>Consultar</small></a></li>
+        <li data-group="Electrónica analógica y potencia"><a href="/academia/solicitar/?tema=electronica-diodos-transistores-bjt&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Diodos y transistores BJT y MOSFET</span> <small>Consultar</small></a></li>
+        <li data-group="Electrónica analógica y potencia" data-alias="opamp op-amp"><a href="/academia/solicitar/?tema=electronica-amplificadores-operacionales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Amplificadores operacionales</span> <small>Consultar</small></a></li>
+        <li data-group="Electrónica analógica y potencia"><a href="/academia/solicitar/?tema=electronica-fuentes-alimentacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fuentes de alimentación</span> <small>Consultar</small></a></li>
+        <li data-group="Electrónica analógica y potencia"><a href="/academia/solicitar/?tema=electronica-convertidores-ac-dc-dc-dc-dc&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Convertidores AC/DC, DC/DC y DC/AC</span> <small>Consultar</small></a></li>
+        <li data-group="Electrónica analógica y potencia"><a href="/academia/solicitar/?tema=electronica-electronica-potencia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Electrónica de potencia</span> <small>Consultar</small></a></li>
+        <li data-group="Sistemas digitales"><a href="/academia/solicitar/?tema=electronica-algebra-booleana&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Álgebra booleana</span> <small>Consultar</small></a></li>
+        <li data-group="Sistemas digitales"><a href="/academia/solicitar/?tema=electronica-mapas-karnaugh&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Mapas de Karnaugh</span> <small>Consultar</small></a></li>
+        <li data-group="Sistemas digitales"><a href="/academia/solicitar/?tema=electronica-circuitos-combinacionales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Circuitos combinacionales y secuenciales</span> <small>Consultar</small></a></li>
+        <li data-group="Sistemas digitales"><a href="/academia/solicitar/?tema=electronica-maquinas-estados-finitos-fsm&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Máquinas de estados finitos (FSM)</span> <small>Consultar</small></a></li>
+        <li data-group="Instrumentación y control"><a href="/academia/solicitar/?tema=electronica-microcontroladores-arduino&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Microcontroladores y Arduino</span> <small>Consultar</small></a></li>
+        <li data-group="Instrumentación y control"><a href="/academia/solicitar/?tema=electronica-sistemas-embebidos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas embebidos</span> <small>Consultar</small></a></li>
+        <li data-group="Instrumentación y control"><a href="/academia/solicitar/?tema=electronica-instrumentacion-electronica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Instrumentación electrónica</span> <small>Consultar</small></a></li>
+        <li data-group="Instrumentación y control"><a href="/academia/solicitar/?tema=electronica-sensores-actuadores&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sensores y actuadores</span> <small>Consultar</small></a></li>
+        <li data-group="Instrumentación y control"><a href="/academia/solicitar/?tema=electronica-sistemas-control&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas de control</span> <small>Consultar</small></a></li>
+        <li data-group="Diseño y simulación" data-alias="tarjetas electrónicas placas de circuito impreso"><a href="/academia/solicitar/?tema=electronica-diseno-esquematico-pcb&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Diseño esquemático y de PCB</span> <small>Consultar</small></a></li>
+        <li data-group="Diseño y simulación"><a href="/academia/solicitar/?tema=electronica-simulacion-analisis&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Simulación y análisis de circuitos</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="sistemas">
+      <h3><a href="/academia/asesorias/sistemas/">Ingeniería de sistemas y software <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Programación y algoritmos"><a href="/academia/solicitar/?tema=sistemas-programacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de programación</span> <small>Consultar</small></a></li>
+        <li data-group="Programación y algoritmos" data-alias="pseudocódigo"><a href="/academia/solicitar/?tema=sistemas-logica-diseno-algoritmos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Lógica y diseño de algoritmos</span> <small>Consultar</small></a></li>
+        <li data-group="Programación y algoritmos" data-alias="POO"><a href="/academia/solicitar/?tema=sistemas-programacion-orientada-objetos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Programación orientada a objetos</span> <small>Consultar</small></a></li>
+        <li data-group="Programación y algoritmos"><a href="/academia/solicitar/?tema=sistemas-python-matlab-fundamentos-c-c&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Python, MATLAB y fundamentos de C/C++</span> <small>Consultar</small></a></li>
+        <li data-group="Programación y algoritmos"><a href="/academia/solicitar/?tema=sistemas-estructuras-datos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Estructuras de datos</span> <small>Consultar</small></a></li>
+        <li data-group="Datos y arquitectura"><a href="/academia/solicitar/?tema=sistemas-bases-datos-sql&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de bases de datos y SQL</span> <small>Consultar</small></a></li>
+        <li data-group="Datos y arquitectura"><a href="/academia/solicitar/?tema=sistemas-sistemas-informaticos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas informáticos</span> <small>Consultar</small></a></li>
+        <li data-group="Datos y arquitectura"><a href="/academia/solicitar/?tema=sistemas-arquitectura-computadores&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Arquitectura de computadores</span> <small>Consultar</small></a></li>
+        <li data-group="Datos y arquitectura"><a href="/academia/solicitar/?tema=sistemas-analisis-visualizacion-datos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Análisis y visualización de datos</span> <small>Consultar</small></a></li>
+        <li data-group="Cómputo aplicado"><a href="/academia/solicitar/?tema=sistemas-metodos-numericos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Métodos numéricos y computacionales</span> <small>Consultar</small></a></li>
+        <li data-group="Cómputo aplicado"><a href="/academia/solicitar/?tema=sistemas-automatizacion-procesos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Automatización de procesos</span> <small>Consultar</small></a></li>
+        <li data-group="Cómputo aplicado"><a href="/academia/solicitar/?tema=sistemas-programacion-aplicada-problemas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Programación aplicada a problemas de ingeniería</span> <small>Consultar</small></a></li>
+        <li data-group="Cómputo aplicado" data-alias="IA"><a href="/academia/solicitar/?tema=sistemas-inteligencia-artificial&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de inteligencia artificial</span> <small>Consultar</small></a></li>
+        <li data-group="Cómputo aplicado"><a href="/academia/solicitar/?tema=sistemas-desarrollo-herramientas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Desarrollo de herramientas computacionales</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="telecomunicaciones">
+      <h3><a href="/academia/asesorias/telecomunicaciones/">Ingeniería de telecomunicaciones <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Redes y direccionamiento"><a href="/academia/solicitar/?tema=telecomunicaciones-redes-computadores&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de redes de computadores</span> <small>Consultar</small></a></li>
+        <li data-group="Redes y direccionamiento"><a href="/academia/solicitar/?tema=telecomunicaciones-modelo-osi-tcp-ip&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Modelo OSI y TCP/IP</span> <small>Consultar</small></a></li>
+        <li data-group="Redes y direccionamiento"><a href="/academia/solicitar/?tema=telecomunicaciones-direccionamiento-ipv4&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Direccionamiento IPv4 e IPv6</span> <small>Consultar</small></a></li>
+        <li data-group="Redes y direccionamiento" data-alias="subredes"><a href="/academia/solicitar/?tema=telecomunicaciones-subnetting&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Subnetting</span> <small>Consultar</small></a></li>
+        <li data-group="Conectividad y simulación" data-alias="enrutamiento conmutación"><a href="/academia/solicitar/?tema=telecomunicaciones-routing-switching&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Routing y switching</span> <small>Consultar</small></a></li>
+        <li data-group="Conectividad y simulación"><a href="/academia/solicitar/?tema=telecomunicaciones-configuracion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Configuración y simulación de redes</span> <small>Consultar</small></a></li>
+        <li data-group="Conectividad y simulación"><a href="/academia/solicitar/?tema=telecomunicaciones-cisco-packet-tracer&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Cisco Packet Tracer</span> <small>Consultar</small></a></li>
+        <li data-group="Señales y comunicaciones"><a href="/academia/solicitar/?tema=telecomunicaciones-senales-sistemas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de señales y sistemas</span> <small>Consultar</small></a></li>
+        <li data-group="Señales y comunicaciones"><a href="/academia/solicitar/?tema=telecomunicaciones-comunicaciones&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de comunicaciones analógicas y digitales</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="renovables">
+      <h3><a href="/academia/asesorias/renovables/">Ingeniería en energías renovables <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Fuentes de energía" data-alias="paneles solares"><a href="/academia/solicitar/?tema=renovables-energia-solar-fotovoltaica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Energía solar fotovoltaica</span> <small>Consultar</small></a></li>
+        <li data-group="Fuentes de energía"><a href="/academia/solicitar/?tema=renovables-energia-solar-termica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Energía solar térmica</span> <small>Consultar</small></a></li>
+        <li data-group="Fuentes de energía"><a href="/academia/solicitar/?tema=renovables-energia-eolica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Energía eólica</span> <small>Consultar</small></a></li>
+        <li data-group="Fuentes de energía"><a href="/academia/solicitar/?tema=renovables-energia-hidroelectrica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Energía hidroeléctrica</span> <small>Consultar</small></a></li>
+        <li data-group="Fuentes de energía"><a href="/academia/solicitar/?tema=renovables-turbinas-hidraulicas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Turbinas hidráulicas</span> <small>Consultar</small></a></li>
+        <li data-group="Balance y aprovechamiento"><a href="/academia/solicitar/?tema=renovables-dimensionamiento-sistemas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Dimensionamiento de sistemas energéticos</span> <small>Consultar</small></a></li>
+        <li data-group="Balance y aprovechamiento"><a href="/academia/solicitar/?tema=renovables-eficiencia-energetica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Eficiencia energética</span> <small>Consultar</small></a></li>
+        <li data-group="Balance y aprovechamiento"><a href="/academia/solicitar/?tema=renovables-balance-energetico&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Balance energético</span> <small>Consultar</small></a></li>
+        <li data-group="Balance y aprovechamiento"><a href="/academia/solicitar/?tema=renovables-sistemas-almacenamiento&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas de almacenamiento de energía</span> <small>Consultar</small></a></li>
+        <li data-group="Balance y aprovechamiento"><a href="/academia/solicitar/?tema=renovables-transferencia-aprovechamiento&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Transferencia y aprovechamiento de energía térmica</span> <small>Consultar</small></a></li>
+        <li data-group="Análisis de proyectos"><a href="/academia/solicitar/?tema=renovables-evaluacion-tecnica-economica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Evaluación técnica y económica de proyectos energéticos</span> <small>Consultar</small></a></li>
+        <li data-group="Análisis de proyectos"><a href="/academia/solicitar/?tema=renovables-simulacion-sistemas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Simulación de sistemas de generación</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="industrial">
+      <h3><a href="/academia/asesorias/industrial/">Ingeniería industrial <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Decisiones y costos"><a href="/academia/solicitar/?tema=industrial-investigacion-operaciones&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Investigación de operaciones</span> <small>Consultar</small></a></li>
+        <li data-group="Decisiones y costos" data-alias="optimización"><a href="/academia/solicitar/?tema=industrial-programacion-lineal&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Programación lineal</span> <small>Consultar</small></a></li>
+        <li data-group="Decisiones y costos"><a href="/academia/solicitar/?tema=industrial-ingenieria-economica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Ingeniería económica</span> <small>Consultar</small></a></li>
+        <li data-group="Decisiones y costos"><a href="/academia/solicitar/?tema=industrial-costos-presupuestos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Costos y presupuestos</span> <small>Consultar</small></a></li>
+        <li data-group="Decisiones y costos"><a href="/academia/solicitar/?tema=industrial-gestion-proyectos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Gestión de proyectos</span> <small>Consultar</small></a></li>
+        <li data-group="Procesos productivos"><a href="/academia/solicitar/?tema=industrial-optimizacion-procesos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Optimización de procesos</span> <small>Consultar</small></a></li>
+        <li data-group="Procesos productivos"><a href="/academia/solicitar/?tema=industrial-gestion-produccion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Gestión de producción</span> <small>Consultar</small></a></li>
+        <li data-group="Procesos productivos"><a href="/academia/solicitar/?tema=industrial-procesos-manufactura&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Procesos de manufactura</span> <small>Consultar</small></a></li>
+        <li data-group="Procesos productivos"><a href="/academia/solicitar/?tema=industrial-simulacion-procesos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Simulación de procesos</span> <small>Consultar</small></a></li>
+        <li data-group="Procesos productivos"><a href="/academia/solicitar/?tema=industrial-mantenimiento-industrial&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Mantenimiento industrial</span> <small>Consultar</small></a></li>
+        <li data-group="Calidad y desempeño"><a href="/academia/solicitar/?tema=industrial-estadistica-aplicada&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Estadística aplicada</span> <small>Consultar</small></a></li>
+        <li data-group="Calidad y desempeño"><a href="/academia/solicitar/?tema=industrial-control-calidad&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Control de calidad</span> <small>Consultar</small></a></li>
+        <li data-group="Calidad y desempeño"><a href="/academia/solicitar/?tema=industrial-productividad-eficiencia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Productividad y eficiencia</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="aeronautica">
+      <h3><a href="/academia/asesorias/aeronautica/">Ingeniería aeronáutica <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Aerodinámica y propulsión"><a href="/academia/solicitar/?tema=aeronautica-aerodinamica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de aerodinámica</span> <small>Consultar</small></a></li>
+        <li data-group="Aerodinámica y propulsión"><a href="/academia/solicitar/?tema=aeronautica-mecanica-fluidos-aplicada&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Mecánica de fluidos aplicada</span> <small>Consultar</small></a></li>
+        <li data-group="Aerodinámica y propulsión"><a href="/academia/solicitar/?tema=aeronautica-termodinamica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Termodinámica</span> <small>Consultar</small></a></li>
+        <li data-group="Aerodinámica y propulsión"><a href="/academia/solicitar/?tema=aeronautica-propulsion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de propulsión</span> <small>Consultar</small></a></li>
+        <li data-group="Aerodinámica y propulsión"><a href="/academia/solicitar/?tema=aeronautica-transferencia-calor&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Transferencia de calor</span> <small>Consultar</small></a></li>
+        <li data-group="Estructuras y simulación" data-alias="vigas cerchas"><a href="/academia/solicitar/?tema=aeronautica-analisis-estructural&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Análisis estructural</span> <small>Consultar</small></a></li>
+        <li data-group="Estructuras y simulación"><a href="/academia/solicitar/?tema=aeronautica-resistencia-materiales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Resistencia de materiales</span> <small>Consultar</small></a></li>
+        <li data-group="Estructuras y simulación"><a href="/academia/solicitar/?tema=aeronautica-modelado-componentes&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Modelado de componentes</span> <small>Consultar</small></a></li>
+        <li data-group="Estructuras y simulación"><a href="/academia/solicitar/?tema=aeronautica-simulaciones-cfd-fea&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Simulaciones CFD y FEA</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="quimica">
+      <h3><a href="/academia/asesorias/quimica/">Ingeniería química y de procesos <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Balances y fundamentos"><a href="/academia/solicitar/?tema=quimica-balances-materia-energia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Balances de materia y energía</span> <small>Consultar</small></a></li>
+        <li data-group="Balances y fundamentos"><a href="/academia/solicitar/?tema=quimica-termodinamica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Termodinámica</span> <small>Consultar</small></a></li>
+        <li data-group="Balances y fundamentos"><a href="/academia/solicitar/?tema=quimica-fenomenos-transporte&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fenómenos de transporte</span> <small>Consultar</small></a></li>
+        <li data-group="Balances y fundamentos"><a href="/academia/solicitar/?tema=quimica-quimica-general-fisicoquimica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Química general y fisicoquímica</span> <small>Consultar</small></a></li>
+        <li data-group="Transporte y operaciones"><a href="/academia/solicitar/?tema=quimica-mecanica-fluidos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Mecánica de fluidos</span> <small>Consultar</small></a></li>
+        <li data-group="Transporte y operaciones"><a href="/academia/solicitar/?tema=quimica-transferencia-calor-masa&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Transferencia de calor y masa</span> <small>Consultar</small></a></li>
+        <li data-group="Transporte y operaciones"><a href="/academia/solicitar/?tema=quimica-operaciones-unitarias&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de operaciones unitarias</span> <small>Consultar</small></a></li>
+        <li data-group="Transporte y operaciones"><a href="/academia/solicitar/?tema=quimica-sistemas-bombeo-tuberias&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas de bombeo y tuberías</span> <small>Consultar</small></a></li>
+        <li data-group="Representación de procesos" data-alias="PID diagrama de flujo tuberías instrumentación"><a href="/academia/solicitar/?tema=quimica-diagramas-procesos-pfd-p-id&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Diagramas de procesos PFD y P&amp;ID</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="materiales">
+      <h3><a href="/academia/asesorias/materiales/">Ingeniería metalúrgica, materiales y minas <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Propiedades y ensayos" data-alias="análisis de materiales"><a href="/academia/solicitar/?tema=materiales-ciencia-materiales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Ciencia de materiales</span> <small>Consultar</small></a></li>
+        <li data-group="Propiedades y ensayos"><a href="/academia/solicitar/?tema=materiales-propiedades-mecanicas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Propiedades mecánicas de los materiales</span> <small>Consultar</small></a></li>
+        <li data-group="Propiedades y ensayos"><a href="/academia/solicitar/?tema=materiales-ensayos-mecanicos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Ensayos mecánicos</span> <small>Consultar</small></a></li>
+        <li data-group="Propiedades y ensayos"><a href="/academia/solicitar/?tema=materiales-mecanica-materiales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Mecánica de materiales</span> <small>Consultar</small></a></li>
+        <li data-group="Metalurgia y fabricación"><a href="/academia/solicitar/?tema=materiales-diagramas-fases&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Diagramas de fases</span> <small>Consultar</small></a></li>
+        <li data-group="Metalurgia y fabricación"><a href="/academia/solicitar/?tema=materiales-tratamientos-termicos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Tratamientos térmicos</span> <small>Consultar</small></a></li>
+        <li data-group="Metalurgia y fabricación"><a href="/academia/solicitar/?tema=materiales-metalurgia&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de metalurgia</span> <small>Consultar</small></a></li>
+        <li data-group="Metalurgia y fabricación"><a href="/academia/solicitar/?tema=materiales-procesos-fabricacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Procesos de fabricación</span> <small>Consultar</small></a></li>
+        <li data-group="Minería" data-alias="geomecánica"><a href="/academia/solicitar/?tema=materiales-mecanica-rocas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de mecánica de rocas</span> <small>Consultar</small></a></li>
+        <li data-group="Minería"><a href="/academia/solicitar/?tema=materiales-sistemas-bombeo-ventilacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Sistemas de bombeo y ventilación</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="ciencias">
+      <h3><a href="/academia/asesorias/ciencias/">Ciencias básicas y matemáticas <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Álgebra y geometría"><a href="/academia/solicitar/?tema=ciencias-matematicas-basicas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Matemáticas básicas</span> <small>Consultar</small></a></li>
+        <li data-group="Álgebra y geometría"><a href="/academia/solicitar/?tema=ciencias-algebra-trigonometria&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Álgebra y trigonometría</span> <small>Consultar</small></a></li>
+        <li data-group="Álgebra y geometría"><a href="/academia/solicitar/?tema=ciencias-geometria-analitica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Geometría analítica</span> <small>Consultar</small></a></li>
+        <li data-group="Álgebra y geometría" data-alias="matrices vectores determinantes"><a href="/academia/solicitar/?tema=ciencias-algebra-lineal&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Álgebra lineal</span> <small>Consultar</small></a></li>
+        <li data-group="Cálculo y análisis" data-alias="derivadas límites derivación"><a href="/academia/solicitar/?tema=ciencias-calculo-diferencial&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Cálculo diferencial</span> <small>Consultar</small></a></li>
+        <li data-group="Cálculo y análisis" data-alias="integrales integración antiderivadas"><a href="/academia/solicitar/?tema=ciencias-calculo-integral&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Cálculo integral</span> <small>Consultar</small></a></li>
+        <li data-group="Cálculo y análisis"><a href="/academia/solicitar/?tema=ciencias-calculo-multivariable-vectorial&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Cálculo multivariable y vectorial</span> <small>Consultar</small></a></li>
+        <li data-group="Cálculo y análisis" data-alias="EDO EDP"><a href="/academia/solicitar/?tema=ciencias-ecuaciones-diferenciales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Ecuaciones diferenciales</span> <small>Consultar</small></a></li>
+        <li data-group="Cálculo y análisis"><a href="/academia/solicitar/?tema=ciencias-variable-compleja&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Variable compleja</span> <small>Consultar</small></a></li>
+        <li data-group="Cálculo y análisis" data-alias="transformada laplace fourier"><a href="/academia/solicitar/?tema=ciencias-transformadas-laplace-fourier&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Transformadas de Laplace y Fourier</span> <small>Consultar</small></a></li>
+        <li data-group="Métodos y estadística"><a href="/academia/solicitar/?tema=ciencias-metodos-numericos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Métodos numéricos</span> <small>Consultar</small></a></li>
+        <li data-group="Métodos y estadística"><a href="/academia/solicitar/?tema=ciencias-probabilidad-estadistica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Probabilidad y estadística</span> <small>Consultar</small></a></li>
+        <li data-group="Física y química"><a href="/academia/solicitar/?tema=ciencias-fisica-mecanica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Física mecánica</span> <small>Consultar</small></a></li>
+        <li data-group="Física y química"><a href="/academia/solicitar/?tema=ciencias-electricidad-magnetismo&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Electricidad y magnetismo</span> <small>Consultar</small></a></li>
+        <li data-group="Física y química"><a href="/academia/solicitar/?tema=ciencias-ondas-oscilaciones&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Ondas y oscilaciones</span> <small>Consultar</small></a></li>
+        <li data-group="Física y química"><a href="/academia/solicitar/?tema=ciencias-fisica-moderna&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Física moderna</span> <small>Consultar</small></a></li>
+        <li data-group="Física y química"><a href="/academia/solicitar/?tema=ciencias-mecanica-cuantica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Fundamentos de mecánica cuántica</span> <small>Consultar</small></a></li>
+        <li data-group="Física y química"><a href="/academia/solicitar/?tema=ciencias-quimica-general&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Química general</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="software">
+      <h3><a href="/academia/asesorias/software/">Software especializado de ingeniería <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Diseño mecánico y manufactura" data-alias="solid works CAD"><a href="/academia/solicitar/?tema=software-solidworks&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>SolidWorks</span> <small>Consultar</small></a></li>
+        <li data-group="Diseño mecánico y manufactura"><a href="/academia/solicitar/?tema=software-autocad&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>AutoCAD</span> <small>Consultar</small></a></li>
+        <li data-group="Diseño mecánico y manufactura" data-alias="CAD diseño"><a href="/academia/solicitar/?tema=software-autodesk-inventor&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Autodesk Inventor</span> <small>Consultar</small></a></li>
+        <li data-group="Diseño mecánico y manufactura" data-alias="FEA FEM MEF elementos finitos"><a href="/academia/solicitar/?tema=software-ansys-mechanical&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>ANSYS Mechanical</span> <small>Consultar</small></a></li>
+        <li data-group="Diseño mecánico y manufactura" data-alias="CFD simulación de fluidos"><a href="/academia/solicitar/?tema=software-ansys-fluent&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>ANSYS Fluent</span> <small>Consultar</small></a></li>
+        <li data-group="Diseño mecánico y manufactura" data-alias="CAM"><a href="/academia/solicitar/?tema=software-mastercam&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Mastercam</span> <small>Consultar</small></a></li>
+        <li data-group="Civil e hidráulica" data-alias="civil3d"><a href="/academia/solicitar/?tema=software-autocad-civil-3d&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>AutoCAD Civil 3D</span> <small>Consultar</small></a></li>
+        <li data-group="Civil e hidráulica" data-alias="BIM"><a href="/academia/solicitar/?tema=software-revit&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Revit</span> <small>Consultar</small></a></li>
+        <li data-group="Civil e hidráulica"><a href="/academia/solicitar/?tema=software-cype&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>CYPE</span> <small>Consultar</small></a></li>
+        <li data-group="Civil e hidráulica" data-alias="redes hidráulicas acueducto"><a href="/academia/solicitar/?tema=software-epanet&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>EPANET</span> <small>Consultar</small></a></li>
+        <li data-group="Civil e hidráulica" data-alias="drenaje alcantarillado"><a href="/academia/solicitar/?tema=software-epa-swmm&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>EPA SWMM</span> <small>Consultar</small></a></li>
+        <li data-group="Eléctrica y electrónica"><a href="/academia/solicitar/?tema=software-etap&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>ETAP</span> <small>Consultar</small></a></li>
+        <li data-group="Eléctrica y electrónica" data-alias="power factory"><a href="/academia/solicitar/?tema=software-digsilent-powerfactory&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>DIgSILENT PowerFactory</span> <small>Consultar</small></a></li>
+        <li data-group="Eléctrica y electrónica"><a href="/academia/solicitar/?tema=software-proteus&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Proteus</span> <small>Consultar</small></a></li>
+        <li data-group="Eléctrica y electrónica"><a href="/academia/solicitar/?tema=software-orcad&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>OrCAD</span> <small>Consultar</small></a></li>
+        <li data-group="Eléctrica y electrónica" data-alias="lt spice"><a href="/academia/solicitar/?tema=software-ltspice&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>LTspice</span> <small>Consultar</small></a></li>
+        <li data-group="Eléctrica y electrónica"><a href="/academia/solicitar/?tema=software-qucs&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Qucs</span> <small>Consultar</small></a></li>
+        <li data-group="Eléctrica y electrónica"><a href="/academia/solicitar/?tema=software-fluidsim&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>FluidSIM</span> <small>Consultar</small></a></li>
+        <li data-group="Programación, cálculo y simulación"><a href="/academia/solicitar/?tema=software-matlab&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>MATLAB</span> <small>Consultar</small></a></li>
+        <li data-group="Programación, cálculo y simulación"><a href="/academia/solicitar/?tema=software-simulink&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Simulink</span> <small>Consultar</small></a></li>
+        <li data-group="Programación, cálculo y simulación"><a href="/academia/solicitar/?tema=software-python&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Python</span> <small>Consultar</small></a></li>
+        <li data-group="Programación, cálculo y simulación"><a href="/academia/solicitar/?tema=software-engineering-equation-solver-ees&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Engineering Equation Solver (EES)</span> <small>Consultar</small></a></li>
+        <li data-group="Programación, cálculo y simulación"><a href="/academia/solicitar/?tema=software-cisco-packet-tracer&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Cisco Packet Tracer</span> <small>Consultar</small></a></li>
+        <li data-group="Programación, cálculo y simulación"><a href="/academia/solicitar/?tema=software-excel-avanzado&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Excel avanzado</span> <small>Consultar</small></a></li>
+        <li data-group="Programación, cálculo y simulación"><a href="/academia/solicitar/?tema=software-latex&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>LaTeX</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+    <section class="result-group" data-area="apoyo-academico">
+      <h3><a href="/academia/asesorias/apoyo-academico/">Servicios académicos y apoyo en tesis <svg aria-hidden="true" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a></h3>
+      <ul>
+        <li data-group="Ejercicios y proyectos"><a href="/academia/solicitar/?tema=apoyo-academico-asesorias-personalizadas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Asesorías personalizadas</span> <small>Consultar</small></a></li>
+        <li data-group="Ejercicios y proyectos" data-alias="parcial examen"><a href="/academia/solicitar/?tema=apoyo-academico-preparacion-parciales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Preparación para parciales y exámenes</span> <small>Consultar</small></a></li>
+        <li data-group="Ejercicios y proyectos"><a href="/academia/solicitar/?tema=apoyo-academico-resolucion-explicada&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Resolución explicada de ejercicios y talleres</span> <small>Consultar</small></a></li>
+        <li data-group="Ejercicios y proyectos"><a href="/academia/solicitar/?tema=apoyo-academico-acompanamiento-proyectos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Acompañamiento en proyectos universitarios</span> <small>Consultar</small></a></li>
+        <li data-group="Ejercicios y proyectos"><a href="/academia/solicitar/?tema=apoyo-academico-modelado-simulaciones&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Modelado y simulaciones computacionales</span> <small>Consultar</small></a></li>
+        <li data-group="Informes, planos y sustentación" data-alias="memoria cálculo"><a href="/academia/solicitar/?tema=apoyo-academico-memorias-calculo&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Memorias de cálculo</span> <small>Consultar</small></a></li>
+        <li data-group="Informes, planos y sustentación" data-alias="informe de laboratorio"><a href="/academia/solicitar/?tema=apoyo-academico-informes-tecnicos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Informes técnicos y de laboratorio</span> <small>Consultar</small></a></li>
+        <li data-group="Informes, planos y sustentación" data-alias="dibujo técnico"><a href="/academia/solicitar/?tema=apoyo-academico-elaboracion-planos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Elaboración de planos y diagramas</span> <small>Consultar</small></a></li>
+        <li data-group="Informes, planos y sustentación"><a href="/academia/solicitar/?tema=apoyo-academico-presentaciones&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Presentaciones y sustentaciones</span> <small>Consultar</small></a></li>
+        <li data-group="Metodología de la investigación" data-alias="tesis proyecto de grado"><a href="/academia/solicitar/?tema=apoyo-academico-trabajos-grado&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Orientación en trabajos de grado e investigación</span> <small>Consultar</small></a></li>
+        <li data-group="Metodología de la investigación"><a href="/academia/solicitar/?tema=apoyo-academico-planteamiento-problema&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Planteamiento del problema, preguntas y objetivos de investigación</span> <small>Consultar</small></a></li>
+        <li data-group="Metodología de la investigación"><a href="/academia/solicitar/?tema=apoyo-academico-justificacion-alcance&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Justificación, alcance, marco teórico y antecedentes</span> <small>Consultar</small></a></li>
+        <li data-group="Metodología de la investigación" data-alias="literatura científica"><a href="/academia/solicitar/?tema=apoyo-academico-revision-bibliografica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Revisión bibliográfica, estado del arte y gestión de fuentes</span> <small>Consultar</small></a></li>
+        <li data-group="Metodología de la investigación" data-alias="metodología"><a href="/academia/solicitar/?tema=apoyo-academico-diseno-metodologico&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Diseño metodológico cualitativo, cuantitativo o mixto</span> <small>Consultar</small></a></li>
+        <li data-group="Metodología de la investigación"><a href="/academia/solicitar/?tema=apoyo-academico-variables-hipotesis&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Variables, hipótesis, población y muestra</span> <small>Consultar</small></a></li>
+        <li data-group="Metodología de la investigación"><a href="/academia/solicitar/?tema=apoyo-academico-instrumentos-recoleccion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Instrumentos de recolección de datos y diseño experimental</span> <small>Consultar</small></a></li>
+        <li data-group="Acompañamiento de trabajos de grado y tesis"><a href="/academia/solicitar/?tema=apoyo-academico-propuestas-pregrado&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Propuestas de pregrado, especialización y maestría</span> <small>Consultar</small></a></li>
+        <li data-group="Acompañamiento de trabajos de grado y tesis"><a href="/academia/solicitar/?tema=apoyo-academico-planificacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Planificación y seguimiento de la investigación</span> <small>Consultar</small></a></li>
+        <li data-group="Acompañamiento de trabajos de grado y tesis" data-alias="correcciones tesis"><a href="/academia/solicitar/?tema=apoyo-academico-revision-capitulos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Revisión de capítulos y observaciones del director</span> <small>Consultar</small></a></li>
+        <li data-group="Acompañamiento de trabajos de grado y tesis"><a href="/academia/solicitar/?tema=apoyo-academico-modelado-simulacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Modelado, simulación y evaluación de alternativas</span> <small>Consultar</small></a></li>
+        <li data-group="Acompañamiento de trabajos de grado y tesis"><a href="/academia/solicitar/?tema=apoyo-academico-discusion-resultados&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Discusión de resultados y conclusiones</span> <small>Consultar</small></a></li>
+        <li data-group="Acompañamiento de trabajos de grado y tesis" data-alias="defensa tesis"><a href="/academia/solicitar/?tema=apoyo-academico-sustentacion-ensayo&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Preparación de la sustentación y ensayo de preguntas</span> <small>Consultar</small></a></li>
+        <li data-group="Análisis de datos científicos"><a href="/academia/solicitar/?tema=apoyo-academico-analisis-interpretacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Análisis e interpretación de resultados</span> <small>Consultar</small></a></li>
+        <li data-group="Análisis de datos científicos"><a href="/academia/solicitar/?tema=apoyo-academico-limpieza-procesamiento&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Limpieza y procesamiento de datos con Python, MATLAB o Excel</span> <small>Consultar</small></a></li>
+        <li data-group="Análisis de datos científicos"><a href="/academia/solicitar/?tema=apoyo-academico-estadistica-descriptiva&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Estadística descriptiva e inferencial y pruebas de hipótesis</span> <small>Consultar</small></a></li>
+        <li data-group="Análisis de datos científicos"><a href="/academia/solicitar/?tema=apoyo-academico-correlacion-regresion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Correlación y regresión</span> <small>Consultar</small></a></li>
+        <li data-group="Análisis de datos científicos"><a href="/academia/solicitar/?tema=apoyo-academico-incertidumbre&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Incertidumbre, sensibilidad y validación de modelos</span> <small>Consultar</small></a></li>
+        <li data-group="Análisis de datos científicos"><a href="/academia/solicitar/?tema=apoyo-academico-categorizacion-analisis&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Categorización y análisis cualitativo</span> <small>Consultar</small></a></li>
+        <li data-group="Análisis de datos científicos"><a href="/academia/solicitar/?tema=apoyo-academico-graficos-tablas&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Gráficos y tablas científicas</span> <small>Consultar</small></a></li>
+        <li data-group="Normativa y documentación técnica"><a href="/academia/solicitar/?tema=apoyo-academico-documentacion-tecnica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Documentación técnica con normativa aplicable</span> <small>Consultar</small></a></li>
+        <li data-group="Normativa y documentación técnica"><a href="/academia/solicitar/?tema=apoyo-academico-busqueda-interpretacion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Búsqueda e interpretación de normas técnicas y reglamentos</span> <small>Consultar</small></a></li>
+        <li data-group="Normativa y documentación técnica"><a href="/academia/solicitar/?tema=apoyo-academico-lectura-ntc-retie-nsr-10&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Lectura de NTC, RETIE, NSR-10, RAS y RITEL en ejercicios académicos</span> <small>Consultar</small></a></li>
+        <li data-group="Normativa y documentación técnica"><a href="/academia/solicitar/?tema=apoyo-academico-consulta-referencias&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Consulta de referencias ASME, ISO y ASTM</span> <small>Consultar</small></a></li>
+        <li data-group="Normativa y documentación técnica"><a href="/academia/solicitar/?tema=apoyo-academico-estructura-manuales&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Estructura de manuales, especificaciones y dosieres de ingeniería</span> <small>Consultar</small></a></li>
+        <li data-group="Normativa y documentación técnica"><a href="/academia/solicitar/?tema=apoyo-academico-revision-requisitos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Revisión de requisitos y trazabilidad de memorias de cálculo</span> <small>Consultar</small></a></li>
+        <li data-group="Redacción científica y referencias"><a href="/academia/solicitar/?tema=apoyo-academico-estructura-informes&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Estructura de informes, artículos y presentaciones</span> <small>Consultar</small></a></li>
+        <li data-group="Redacción científica y referencias"><a href="/academia/solicitar/?tema=apoyo-academico-coherencia-redaccion&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Coherencia, redacción y estilo de textos propios</span> <small>Consultar</small></a></li>
+        <li data-group="Redacción científica y referencias" data-alias="APA7 bibliografía"><a href="/academia/solicitar/?tema=apoyo-academico-citacion-referencias-apa&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Citación y referencias en APA 7, IEEE y Vancouver</span> <small>Consultar</small></a></li>
+        <li data-group="Redacción científica y referencias"><a href="/academia/solicitar/?tema=apoyo-academico-presentacion-trabajos&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Presentación de trabajos con normas ICONTEC</span> <small>Consultar</small></a></li>
+        <li data-group="Redacción científica y referencias"><a href="/academia/solicitar/?tema=apoyo-academico-tablas-figuras&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Tablas, figuras y ecuaciones en documentos académicos</span> <small>Consultar</small></a></li>
+        <li data-group="Redacción científica y referencias"><a href="/academia/solicitar/?tema=apoyo-academico-integridad-academica&amp;publico=orientacion&amp;tipo=asesoria&amp;origen=asesorias"><span>Integridad académica, originalidad y uso ético de fuentes</span> <small>Consultar</small></a></li>
+      </ul>
+    </section>
+  </template>
+</section>
+
+<div class="wrap more-practice"><h2>Prácticas guiadas</h2><p>Explora un ejercicio completo y consulta qué llevar a la sesión.</p></div>
 <div class="wrap offerings">
   <article>
     <div>
@@ -172,7 +718,7 @@
 <footer class="bottom">
   <div class="wrap foot">
     <div class="sign"><a href="/academia/"><img width="207" height="68" src="/academia/assets/brand/firma-oscura.svg" alt="Academia DISMEK, inicio"></a><p>Ingeniería que se entiende.<br>Conocimiento que se aplica.</p></div>
-    <div><strong>Academia</strong><a href="/academia/asesorias/">Asesorías</a><a href="/academia/talleres/">Talleres</a><a href="/academia/empresas/">Empresas</a><a href="/academia/ensena/">DISMEK Enseña</a></div>
+    <div><strong>Academia</strong><a href="/academia/asesorias/#areas">Áreas de estudio</a><a href="/academia/asesorias/">Asesorías</a><a href="/academia/talleres/">Talleres</a><a href="/academia/empresas/">Empresas</a><a href="/academia/ensena/">DISMEK Enseña</a></div>
     <div><strong>Para empezar</strong><a href="/academia/#metodo">Cómo trabajamos</a><a href="/academia/#docentes">Quién enseña</a><a href="/academia/#preguntas">Preguntas frecuentes</a><a href="/academia/privacidad/">Privacidad</a></div>
     <div><strong>Contacto</strong><a href="/academia/solicitar/">Preparar mi consulta</a><a href="https://dismek.co/" data-engineering>DISMEK Ingeniería <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
 <path d="M5 19 19 5M6 5h13v13"/>
