@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /academia/
+Sitemap: https://dismek.co/academia/sitemap.xml

@@ -1,0 +1,231 @@
+/* Sin llamadas a servicios externos, sin datos escritos en la consulta. */
+@page {
+  size: letter portrait;
+  margin: 14mm 16mm;
+}
+* {
+  print-color-adjust: exact;
+  -webkit-print-color-adjust: exact;
+}
+:root {
+  font-size: 10.5pt;
+  line-height: 1.4;
+  --space: 4mm;
+  --gutter: 0px;
+}
+body,
+.paper,
+.band {
+  background: white;
+}
+.top,
+.bottom,
+.skip,
+button,
+.closing,
+.crumbs,
+.btn,
+.actions,
+.noprint,
+video,
+.interactive,
+.form-panel,
+.review,
+.lesson-head,
+.video-area,
+.class-live,
+.lesson-next,
+.integrity {
+  display: none !important;
+}
+.wrap {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0 auto;
+}
+h1 {
+  font-size: 22pt;
+}
+h2 {
+  font-size: 15pt;
+}
+h3 {
+  font-size: 12pt;
+}
+h1,
+h2,
+h3 {
+  break-after: avoid;
+}
+p,
+td,
+th,
+li {
+  orphans: 3;
+  widows: 3;
+}
+figure,
+table,
+tr,
+.worksheet-field {
+  break-inside: avoid;
+}
+a {
+  color: var(--ink);
+  text-decoration: none;
+}
+.sheet {
+  border: 0;
+  padding: 0;
+  box-shadow: none;
+}
+.board.ready .fallback {
+  display: block;
+}
+.hero,
+.split,
+.method,
+.triptych {
+  display: block;
+  padding: 3mm 0;
+}
+.hero .intro h1 {
+  font-size: 26pt;
+  max-width: none;
+}
+.hero .intro p {
+  font-size: 11pt;
+}
+table {
+  font-size: 10pt;
+  margin-top: 1.5mm;
+  table-layout: auto;
+}
+th,
+td {
+  padding: 2mm 1.5mm;
+}
+caption {
+  text-align: left;
+  margin: 1.5mm 0;
+}
+.print-only {
+  display: block !important;
+}
+.print-sign {
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6mm;
+  border-bottom: 1pt solid var(--teal);
+  padding: 0 0 3mm;
+  margin-bottom: 5mm;
+}
+.print-sign img {
+  width: 39mm;
+}
+.print-sign span {
+  font-weight: 700;
+  color: var(--teal);
+}
+.lesson-print h2,
+.lesson-print h2:not(:first-of-type) {
+  font-size: 13pt;
+  line-height: 1.15;
+  margin: 3mm 0 1mm;
+}
+.lesson-print h2.print-only {
+  margin-top: 0;
+  font-size: 17pt;
+}
+.lesson-print .print-only + h2 {
+  display: none;
+}
+.lesson-print p,
+.worksheet p {
+  font-size: 10.5pt;
+  line-height: 1.32;
+  max-width: none;
+  margin: 1.2mm 0;
+  color: var(--ink);
+}
+.lesson-print .equations {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5mm;
+  padding: 0;
+  margin: 2mm 0;
+}
+.lesson-print .equations > div {
+  padding: 3mm;
+  background: var(--mint);
+  break-inside: avoid;
+}
+.lesson-print .equations p {
+  font-size: 10pt;
+}
+.lesson-print .equations h3 {
+  font-size: 11pt;
+}
+.lesson-print .comparison {
+  margin: 1.5mm 0 2mm;
+  table-layout: auto;
+}
+.lesson-print .comparison th,
+.lesson-print .comparison td {
+  padding: 1.1mm 1.5mm;
+  font-size: 9pt;
+}
+.lesson-print .source {
+  font-size: 9pt;
+}
+.lesson-print .writing {
+  height: 15mm;
+  margin-top: 2mm;
+}
+.lesson-print .writing:after {
+  content: none;
+}
+.worksheet h1 {
+  font-size: 20pt;
+}
+.worksheet .worksheet-field {
+  padding: 0;
+  margin: 4mm 0 0;
+}
+.worksheet .writing {
+  height: 17mm;
+  margin: 1mm 0;
+}
+.worksheet .long .writing {
+  height: 32mm;
+}
+.worksheet h2 {
+  font-size: 12pt;
+  margin: 0;
+}
+.worksheet .worksheet-field p {
+  font-size: 9pt;
+  line-height: 1.25;
+  margin: 0.7mm 0 0;
+}
+.writing {
+  background: none;
+  position: relative;
+  border-bottom: 0.55pt solid #a7b8be;
+}
+.writing::before,
+.long .writing::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 50%;
+  border-bottom: 0.55pt solid #a7b8be;
+}
+.long .writing::after {
+  inset: 25% 0;
+  border-top: 0.55pt solid #a7b8be;
+}
+html[data-pagina="solicitar"] main::before {
+  content: "Academia DISMEK · Por privacidad, el borrador de consulta se excluye de la impresión.";
+}

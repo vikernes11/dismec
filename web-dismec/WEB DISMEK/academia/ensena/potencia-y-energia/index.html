@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es-CO" data-pagina="leccion">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Potencia y energía explicadas con dos máquinas | DISMEK Enseña</title>
+<meta name="description" content="Modifica los horarios de dos máquinas de 10 o 6 kW. Compara el máximo de potencia y los kilovatios hora del turno con gráficos, video y cálculos.">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#00695F">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; media-src 'self'">
+<link rel="canonical" href="https://dismek.co/academia/ensena/potencia-y-energia/">
+<meta property="og:title" content="Potencia y energía explicadas con dos máquinas | DISMEK Enseña">
+<meta property="og:description" content="Modifica los horarios de dos máquinas de 10 o 6 kW. Compara el máximo de potencia y los kilovatios hora del turno con gráficos, video y cálculos.">
+<meta property="og:url" content="https://dismek.co/academia/ensena/potencia-y-energia/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:site_name" content="Academia DISMEK">
+<meta property="og:image" content="https://dismek.co/academia/assets/brand/social.png">
+<meta property="og:image:alt" content="Academia DISMEK. Ingeniería que se entiende. Conocimiento que se aplica.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/academia/assets/brand/simbolo.svg">
+<link rel="icon" type="image/png" sizes="16x16" href="/academia/assets/brand/icono-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/academia/assets/brand/icono-32.png">
+<link rel="apple-touch-icon" href="/academia/assets/brand/icono-180.png">
+<link rel="manifest" href="/academia/site.webmanifest">
+<link rel="preload" href="/academia/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/academia/assets/academia.css">
+<link rel="stylesheet" href="/academia/assets/imprimir.css" media="print">
+<link rel="modulepreload" href="/academia/assets/modelo.js"><script type="module" blocking="render" src="/academia/assets/sitio.js"></script>
+<script type="module" blocking="render" src="/academia/assets/clase.js"></script></head>
+<body>
+<a class="skip" href="#principal">Saltar al contenido</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="/academia/" aria-label="Academia DISMEK, inicio"><img width="192" height="63" src="/academia/assets/brand/firma.svg" alt="Academia DISMEK"></a>
+    <button class="hamburger" hidden type="button" aria-controls="nav-principal" aria-expanded="false" aria-label="Abrir menú"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 6h18M3 12h18M3 18h18"/>
+</svg><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 5l14 14M5 19 19 5"/>
+</svg></button>
+    <nav id="nav-principal" aria-label="Navegación educativa">
+      <a href="/academia/asesorias/">Asesorías</a>
+      <a href="/academia/talleres/">Talleres</a>
+      <a href="/academia/empresas/">Empresas</a>
+      <a href="/academia/ensena/" aria-current="location">DISMEK Enseña</a>
+      <a href="https://dismek.co/" class="engineering" data-engineering>DISMEK Ingeniería <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 19 19 5M6 5h13v13"/>
+</svg></a>
+    </nav>
+    <a class="btn primary header-cta" href="/academia/solicitar/?tema=energia&amp;publico=estudiante&amp;tipo=asesoria&amp;origen=clase">Solicitar asesoría</a>
+  </div>
+</header>
+<main id="principal" tabindex="-1">
+<div class="paper lesson-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Ruta de navegación"><a href="/academia/"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M2 11 12 2l10 9M5 9v12h5v-6h4v6h5V9"/>
+</svg>Inicio</a>
+<span aria-hidden="true">/</span><a href="/academia/ensena/">DISMEK Enseña</a><span aria-hidden="true">/</span><span aria-current="page">Potencia y energía</span></nav>
+    <h1>¿10 o 20 kW? <em>La misma energía en dos horarios.</em></h1>
+    <p class="lead">Predice qué pasará o cambia el horario directamente. Observa la altura de la curva y el área que queda debajo.</p>
+  </div>
+</div>
+<div class="paper class-live" id="seis">
+  <div class="wrap lab">
+    <section class="sheet board" data-experiment aria-labelledby="pregunta">
+  <div class="sheet-head"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M2 4c3-1 7-1 10 1v16c-3-2-7-3-10-2Zm20 0c-3-1-7-1-10 1v16c3-2 7-3 10-2Z"/>
+</svg><a href="/academia/ensena/">DISMEK Enseña</a><span>Ejemplo simplificado</span></div>
+  <h2 id="pregunta">Dos máquinas de <span data-rated>10</span> kW funcionan una hora cada una. Si las enciendes juntas, ¿cambia la energía total?</h2>
+  <div class="interactive">
+    <div class="responses switches" role="group" aria-labelledby="pregunta">
+      <button type="button" data-answer="sube" aria-pressed="false">Aumenta</button>
+      <button type="button" data-answer="igual" aria-pressed="false">Queda igual</button>
+      <button type="button" data-answer="baja" aria-pressed="false">Disminuye</button>
+    </div>
+    <p role="status" class="feedback" data-feedback></p>
+    <div class="controls">
+      <div class="schedule switches" role="group" aria-label="Horario de la máquina 2">
+        <button type="button" data-time="turnos" aria-pressed="true">Por turnos</button><button type="button" data-time="juntas" aria-pressed="false">Al mismo tiempo</button>
+      </div>
+<div class="load switches" role="group" aria-label="Potencia de cada máquina">
+      <button type="button" data-power="10" aria-pressed="true">10 kW</button><button type="button" data-power="6" aria-pressed="false">6 kW</button>
+      </div>    </div>
+    <div class="profile" role="img" aria-label="Máquina 1 de 08:00 a 09:00. Máquina 2 de 09:00 a 10:00. Ambas de 10 kW." data-profile>
+      <div class="axis"><span>08:00</span><span>09:00</span><span>10:00</span></div>
+      <div class="machine">
+        <img src="/academia/assets/media/motor.webp" width="90" height="60" alt="">
+        <span><b>Máquina 1</b><span><span data-rated>10</span> kW</span></span>
+      </div>
+      <div class="rail"><div class="run m1"></div></div>
+      <div class="machine">
+        <img src="/academia/assets/media/motor.webp" width="90" height="60" alt="">
+        <span><b>Máquina 2</b><span><span data-rated>10</span> kW</span></span>
+      </div>
+      <div class="rail"><div class="run m2"></div></div>
+    </div>
+    <figure class="chart" aria-label="Potencia activa en función del tiempo">
+      <div class="graph-label">Potencia<br>(kW)</div>
+      <div class="plot">
+        <div class="y-axis"><span>20</span><span>10</span><span>0</span></div>
+        <svg viewBox="0 0 400 120" preserveAspectRatio="none" role="img" aria-labelledby="graph-title">
+          <title id="graph-title">10 kW de 08:00 a 10:00</title>
+          <path data-area d="M0 120V60H200V60H400V120Z" fill="#b7ecdf" fill-opacity=".78"/>
+          <path data-line d="M0 60H200V60H400" stroke="#00695F" stroke-width="3" fill="none" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <span class="plot-value" data-max-graph>10 kW</span>
+        <div class="axis"><span>08:00</span><span>09:00</span><span>10:00</span></div>
+      </div>
+      <figcaption>Tiempo (hora del día)</figcaption>
+    </figure>
+    <div class="metrics" aria-live="polite" aria-atomic="true">
+      <div><strong data-max>10 kW</strong><span>Potencia máxima<span class="sr"> del ejemplo</span></span></div>
+      <div><strong data-energy>20 kWh</strong><span>Energía total</span></div>
+    </div>
+    <details class="numbers">
+      <summary>Ver datos y cálculo <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m5 9 7 7 7-7"/>
+</svg></summary>
+      <table><caption>Potencia activa durante cada hora</caption>
+        <thead><tr><th scope="col">Intervalo</th><th scope="col">Máquina 1</th><th scope="col">Máquina 2</th><th scope="col">Total</th></tr></thead>
+        <tbody><tr data-interval><th scope="row">08:00–09:00</th><td></td><td></td><td></td></tr><tr data-interval><th scope="row">09:00–10:00</th><td></td><td></td><td></td></tr></tbody>
+      </table>
+      <p data-equation></p><p>La potencia máxima es el mayor total por intervalo. El área bajo la curva representa la energía.</p>
+    </details>
+  </div>
+  <div class="fallback">
+    <table class="comparison">
+  <caption>Dos equipos iguales, una hora cada uno</caption>
+  <thead><tr><th scope="col">Por equipo y horario</th><th scope="col">08:00–09:00</th><th scope="col">09:00–10:00</th><th scope="col">Energía</th><th scope="col">Máximo</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">10 kW · Por turnos</th><td>10 kW</td><td>10 kW</td><td>20 kWh</td><td>10 kW</td></tr>
+    <tr><th scope="row">10 kW · Juntos</th><td>20 kW</td><td>0 kW</td><td>20 kWh</td><td>20 kW</td></tr>
+    <tr><th scope="row">6 kW · Por turnos</th><td>6 kW</td><td>6 kW</td><td>12 kWh</td><td>6 kW</td></tr>
+    <tr><th scope="row">6 kW · Juntos</th><td>12 kW</td><td>0 kW</td><td>12 kWh</td><td>12 kW</td></tr>
+  </tbody>
+</table>
+
+    <p>La energía queda igual. Cada equipo trabaja una hora. Al encenderlos juntos, las dos potencias se suman durante la primera hora y la segunda queda libre.</p>
+    <a href="/academia/ensena/potencia-y-energia/#procedimiento">Revisar el procedimiento</a>
+  </div>
+</section>
+
+    <div class="steps">
+      <h2>Lee la gráfica</h2>
+      <p>La <strong>potencia activa</strong>, en kilovatios (kW), indica qué tan rápido se usa la energía. La <strong>energía</strong>, en kilovatios hora (kWh), se acumula durante el turno.</p>
+      <p class="inference" data-reading>Por turnos hay una máquina encendida cada hora. La potencia máxima es de 10 kW y la energía total es de 20 kWh.</p>
+      <h3>Ahora prueba con dos máquinas de 6 kW</h3>
+      <p>Anticipa el máximo si coinciden y la energía del turno. Cambia de horario y contrasta tu predicción.</p>
+      <button type="button" class="btn outline" data-six hidden>Probar con 6 kW <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></button>
+      <p class="compared" role="status" data-compared hidden>Ya comparaste los cuatro casos. ¿Qué magnitud cambia cuando las máquinas coinciden?</p>
+      <a class="go" href="#procedimiento">Ver procedimiento y tabla <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m5 9 7 7 7-7"/>
+</svg></a>
+    </div>
+  </div>
+</div>
+<section class="wrap lesson-print space" id="procedimiento">
+  <div class="print-only print-sign"><img src="/academia/assets/brand/firma.svg" width="160" height="53" alt="Academia DISMEK"><span>DISMEK Enseña · Hoja de comprobación</span></div>
+  <h2 class="print-only">Potencia y energía en un taller</h2>
+  <h2>Cómo comprobar el resultado</h2>
+  <p><strong>Objetivo.</strong> Compara dos máquinas de 10 kW que funcionan una hora cada una entre las 08:00 y las 10:00. La primera trabaja de 08:00 a 09:00. La segunda se enciende al terminar la primera o al mismo tiempo.</p>
+  <p><strong>Ejemplo simplificado.</strong> Cada carga tiene potencia activa constante mientras funciona y nula al apagarse. Se omiten otras cargas y los transitorios de arranque y parada.</p>
+  <h2>1. Suma las potencias de cada intervalo</h2>
+  <p>Divide el turno en dos intervalos de una hora. Suma solo las potencias de los equipos encendidos en cada uno. El mayor de los dos totales es la potencia máxima del ejemplo.</p>
+  <h2>2. Multiplica por la duración y suma</h2>
+  <p>La energía total es <strong>E = P₁ × Δt₁ + P₂ × Δt₂</strong>. Aquí P₁ y P₂ son las potencias totales del primer y segundo intervalo. Sus duraciones Δt₁ y Δt₂ son de 1 h cada una.</p>
+  <div class="equations">
+    <div><h3>Por turnos</h3><p>10 kW + 0 kW = 10 kW<br>0 kW + 10 kW = 10 kW</p><p>E = 10 kW × 1 h + 10 kW × 1 h<br><strong>E = 20 kWh · Máximo de 10 kW</strong></p></div>
+    <div><h3>Al mismo tiempo</h3><p>10 kW + 10 kW = 20 kW<br>0 kW + 0 kW = 0 kW</p><p>E = 20 kW × 1 h + 0 kW × 1 h<br><strong>E = 20 kWh · Máximo de 20 kW</strong></p></div>
+  </div>
+  <h2>3. Repite el cálculo con 6 kW por máquina</h2>
+  <p>Por turnos, 6 kW × 1 h + 6 kW × 1 h = 12 kWh. Si coinciden, 12 kW × 1 h + 0 kW × 1 h = 12 kWh. El máximo pasa de 6 a 12 kW.</p>
+  <table class="comparison">
+  <caption>Dos equipos iguales, una hora cada uno</caption>
+  <thead><tr><th scope="col">Por equipo y horario</th><th scope="col">08:00–09:00</th><th scope="col">09:00–10:00</th><th scope="col">Energía</th><th scope="col">Máximo</th></tr></thead>
+  <tbody>
+    <tr><th scope="row">10 kW · Por turnos</th><td>10 kW</td><td>10 kW</td><td>20 kWh</td><td>10 kW</td></tr>
+    <tr><th scope="row">10 kW · Juntos</th><td>20 kW</td><td>0 kW</td><td>20 kWh</td><td>20 kW</td></tr>
+    <tr><th scope="row">6 kW · Por turnos</th><td>6 kW</td><td>6 kW</td><td>12 kWh</td><td>6 kW</td></tr>
+    <tr><th scope="row">6 kW · Juntos</th><td>12 kW</td><td>0 kW</td><td>12 kWh</td><td>12 kW</td></tr>
+  </tbody>
+</table>
+
+  <h2>4. Justifica tu decisión</h2>
+  <p>Si solo buscas reducir el máximo del ejemplo, ¿qué horario elegirías y por qué? Explica qué pasa con la altura y el área bajo la curva.</p>
+  <div class="writing print-only"></div>
+  <p><strong>Comprobación.</strong> Al separar las horas baja el máximo. El área permanece igual porque cada equipo trabaja el mismo tiempo. El ejemplo no predice ahorro, valor de la factura, calidad del suministro ni capacidad disponible de una instalación.</p>
+  <p class="source">Referencia de unidades · U.S. Energy Information Administration, <a href="https://www.eia.gov/energyexplained/electricity/measuring-electricity.php" lang="en" rel="noreferrer">Measuring electricity</a>.</p>
+  <div class="actions noprint"><button type="button" class="btn outline" data-print hidden><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M6 8V3h12v5M6 17H3V8h18v9h-3M6 14h12v7H6zM17 11h.2"/>
+</svg> Imprimir o guardar en PDF</button><a href="/academia/ensena/hoja-de-trabajo/">Abrir hoja en blanco</a></div>
+</section>
+<section class="paper video-area space">
+  <div class="wrap video-inner">
+    <div class="player">
+      <a class="play-episode" href="/academia/assets/media/episodio.mp4" aria-label="Reproducir Misma energía, el doble de potencia, 40 segundos">
+        <img src="/academia/assets/media/episodio.jpg" alt="" loading="lazy" width="720" height="1280">
+        <span><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="12" cy="12" r="10"/><path fill="currentColor" stroke="none" d="M10 7.5v9l7-4.5Z"/>
+</svg> Reproducir · 40 s</span>
+      </a>
+      <video hidden playsinline preload="none" width="720" height="1280" aria-label="Misma energía, el doble de potencia, video de DISMEK">
+        <track label="Español" kind="captions" src="/academia/assets/media/episodio.vtt" srclang="es-CO">
+      </video>
+      <div class="transport" hidden role="group" aria-label="Reproducción del episodio">
+        <div><input type="range" min="0" max="41" step="0.1" value="0" aria-label="Posición en segundos"><span data-clock>0:00</span></div>
+        <div><button type="button" data-toggle>Pausar</button><button type="button" data-sound>Silenciar</button></div>
+        <div><button type="button" aria-pressed="true" data-cc>Subtítulos</button><button type="button" data-screen hidden>Ampliar</button></div>
+      </div>
+      <p class="note" role="status" data-player-status></p>
+    </div>
+    <div><h2>Misma energía, el doble de potencia</h2>
+      <p>En este episodio de DISMEK, sigue el reloj de dos talleres y compara sus curvas. El video dura unos 40 segundos, incluye subtítulos y solo se reproduce cuando tú lo decides.</p>
+      <details class="disclosure"><summary>Leer la transcripción <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="m5 9 7 7 7-7"/>
+</svg></summary>
+        <p>Misma energía. ¿Qué taller necesitó el doble de potencia? Cada taller tiene dos máquinas iguales. Cada máquina consume diez kilovatios durante una hora. En el primero trabajan por turnos. Una termina y la otra arranca. El máximo es de diez kilovatios. En el segundo trabajan juntas. Por eso piden veinte kilovatios durante una hora. Ambos talleres consumieron veinte kilovatios hora. La diferencia está en cuándo trabajan. Si vas a instalar otra máquina, revisa qué equipos coinciden durante el turno. Solicita tu estudio de carga en dismek.co.</p>
+        <p><strong>Descripción visual.</strong> En el taller A, dos franjas se suceden y la curva se mantiene en 10 kW durante dos horas. En B coinciden, la curva alcanza 20 kW la primera hora y baja a cero la segunda. Las áreas de ambos perfiles son iguales.</p>
+      </details>
+    </div>
+  </div>
+</section>
+<section class="band space lesson-next"><div class="wrap">
+  <h2>¿Qué cambia en tu ejercicio?</h2>
+  <p>Indica qué intervalo te cuesta interpretar y en qué paso aparece la diferencia.</p>
+  <div class="actions"><a class="btn primary" href="/academia/solicitar/?tema=energia&amp;publico=estudiante&amp;tipo=asesoria&amp;origen=clase" >Quiero revisar un ejercicio de potencia y energía<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M3 12h17M14 5l7 7-7 7"/>
+</svg></a>
+    <a href="https://dismek.co/servicios/diseno-electrico-y-energia.html">Necesito evaluar una instalación real <svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 19 19 5M6 5h13v13"/>
+</svg></a>
+  </div>
+</div></section>
+</main>
+<footer class="bottom">
+  <div class="wrap foot">
+    <div class="sign"><a href="/academia/"><img width="207" height="68" src="/academia/assets/brand/firma-oscura.svg" alt="Academia DISMEK, inicio"></a><p>Ingeniería que se entiende.<br>Conocimiento que se aplica.</p></div>
+    <div><strong>Academia</strong><a href="/academia/asesorias/">Asesorías</a><a href="/academia/talleres/">Talleres</a><a href="/academia/empresas/">Empresas</a><a href="/academia/ensena/">DISMEK Enseña</a></div>
+    <div><strong>Para empezar</strong><a href="/academia/#metodo">Cómo trabajamos</a><a href="/academia/#docentes">Quién enseña</a><a href="/academia/#preguntas">Preguntas frecuentes</a><a href="/academia/privacidad/">Privacidad</a></div>
+    <div><strong>Contacto</strong><a href="/academia/solicitar/">Preparar mi consulta</a><a href="https://dismek.co/" data-engineering>DISMEK Ingeniería <svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M5 19 19 5M6 5h13v13"/>
+</svg></a><a href="https://dismek.co/#contacto">Necesito contratar un proyecto</a></div>
+  </div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "name": "Academia DISMEK",
+  "short_name": "Academia",
+  "lang": "es-CO",
+  "display": "browser",
+  "start_url": "/academia/",
+  "scope": "/academia/",
+  "background_color": "#F6F9F8",
+  "theme_color": "#00695F",
+  "icons": [
+    {
+      "src": "/academia/assets/brand/icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/academia/assets/brand/icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
