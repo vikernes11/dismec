@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://dismek.co/sitemap.xml
+Sitemap: https://dismek.co/academia/sitemap.xml
